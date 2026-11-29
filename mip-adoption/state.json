@@ -1,10 +1,10 @@
 {
   "schema": "monscope.mip-adoption.state.v2",
-  "updated_at": "2026-11-22T11:45:35.542Z",
+  "updated_at": "2026-11-29T11:37:00.205Z",
   "mip2": {
     "thresholdBytes": 24576,
     "initcodeLimitBytes": 49152,
-    "totalContractsScanned": 58689,
+    "totalContractsScanned": 59944,
     "contractsAboveThreshold": [
       {
         "address": "0xc156186a2c954a8e07354b8bad972ea9a44ef46f",
@@ -12339,6 +12339,491 @@
         "deploymentBlock": 124246204,
         "deploymentTx": "0x5945325a7c6a6a5a5f447d8adeebb01e9ac70b50f669b716f59c7ead982824af",
         "firstSeenAt": "2026-11-22T11:43:30.214Z"
+      },
+      {
+        "address": "0xd71e12f8d40ace96cd25aba37e785a3c8d3b9de8",
+        "codeSize": 30189,
+        "initcodeBytes": 30477,
+        "deployer": "0xccfaa5a35913a2d79b2a3f15c92fe470d733a6a3",
+        "deploymentBlock": 124385890,
+        "deploymentTx": "0x67983413f2277169cfbb2d3701b2b64b6ed704bac776ad1a7c69df177121a46b",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x379a58c7d934fa7b3d90058a995d72e3c7572822",
+        "codeSize": 30189,
+        "initcodeBytes": 30477,
+        "deployer": "0xccfaa5a35913a2d79b2a3f15c92fe470d733a6a3",
+        "deploymentBlock": 124385898,
+        "deploymentTx": "0x64eb78128c6104484a76e8d01ecbfd6af348b950ce7e1cf725148ec964d000d5",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0xefa0f822ef9685059184a2556fef48cf412f9067",
+        "codeSize": 30189,
+        "initcodeBytes": 30477,
+        "deployer": "0xccfaa5a35913a2d79b2a3f15c92fe470d733a6a3",
+        "deploymentBlock": 124385906,
+        "deploymentTx": "0xf8b61c9ac453b387f4bd3695d4a5f48f06b608c8df746cce8027dd334c98289f",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x5464dca30ca4e43f4724332d787d9a250ab1ed58",
+        "codeSize": 30189,
+        "deployer": "0xccfaa5a35913a2d79b2a3f15c92fe470d733a6a3",
+        "deploymentBlock": 124385902,
+        "deploymentTx": "0xa26af7acf60ccc6f3058e4c89bb0915ba0ffc2ad5dbf65dadc966cdf102701c8",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x793a023488db7450bfe2e8c4ae530654863e6065",
+        "codeSize": 30189,
+        "deployer": "0xccfaa5a35913a2d79b2a3f15c92fe470d733a6a3",
+        "deploymentBlock": 124385894,
+        "deploymentTx": "0x1c60bb54ce61e7f49a3b3108dd850d72bc5dfc40211c3d434a9f8fd19ad1a4dc",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x1326dac18e265d2effa57e5eb562fa7653a16eab",
+        "codeSize": 29268,
+        "deployer": "0xa01e5634faa6242eb079c3d6d1b545d163659234",
+        "deploymentBlock": 124573104,
+        "deploymentTx": "0xea905bcb80c8f8295bf5a64f3e474c2550a385146d40273afbdafebb0ac40911",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x723f65972a49355d0a37214443b6afc04582a792",
+        "codeSize": 37006,
+        "deployer": "0x256ff38d3d199ef6bc0ba30dd06bcf34ffa457ea",
+        "deploymentBlock": 124644843,
+        "deploymentTx": "0xc9ca80defe3da6d68ac98081a7f9caead7127651681d89342443ad79eea86a70",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x39ee8059f51144e2e64a9d7399015985b84b86a3",
+        "codeSize": 29269,
+        "deployer": "0xa01e5634faa6242eb079c3d6d1b545d163659234",
+        "deploymentBlock": 124647796,
+        "deploymentTx": "0x36054c9b169dcef04a54418c2061f0f53a1691f198b5d39dfd95facbe184a0db",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x1e32de590cf1298cc4296974c67a351ea72b063a",
+        "codeSize": 127091,
+        "deployer": "0xa01e5634faa6242eb079c3d6d1b545d163659234",
+        "deploymentBlock": 124647817,
+        "deploymentTx": "0x19da5b9295116e2d6aa8d05e05e268abf96af3467b7530e194f92d8e1e720f63",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x4c1efb24af08c5187e3f2ccee0d7cd092ca2f295",
+        "codeSize": 40398,
+        "deployer": "0x5c3375730c1aa117d99013c607ead47e7a4a4fed",
+        "deploymentBlock": 124725249,
+        "deploymentTx": "0xd1b85b05249f5868f19e44bb2b011b150ca603c5e415beb6dede9ce6c3a1f1f2",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0xe332f2595a157ea4afc1caf9698296df4684737b",
+        "codeSize": 73752,
+        "deployer": "0x7296d0c5e3e3e936b149d2d418d1f7c1da1ad107",
+        "deploymentBlock": 124730419,
+        "deploymentTx": "0xafb8b269665c85cf175304bc03e4429aedf25557495da4307ad5e8aab7aba8e4",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x1b5e936dff9970057f2ba38bbdc5800e813634d7",
+        "codeSize": 75819,
+        "deployer": "0x7296d0c5e3e3e936b149d2d418d1f7c1da1ad107",
+        "deploymentBlock": 124763285,
+        "deploymentTx": "0x0fe0be7944d1cb7b4f09fc240e847d9f001e7e4ce2d8a31fe6aa079aaa91e932",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x14a3aedc4b9519acd1c1965d8f0f6ef871d97eac",
+        "codeSize": 44442,
+        "initcodeBytes": 44468,
+        "deployer": "0x0917f39ec7953c3b10354df4883a1ca1980297c4",
+        "deploymentBlock": 124780094,
+        "deploymentTx": "0xb4f952df5a8d46c7471627505429d20012dc1e82ba4ddbe408938140154cbc30",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x3adc1856b88bbdd9c87b7e3addda82bbd6a473c2",
+        "codeSize": 37006,
+        "deployer": "0x256ff38d3d199ef6bc0ba30dd06bcf34ffa457ea",
+        "deploymentBlock": 124823881,
+        "deploymentTx": "0x16a1c7da1b95030315f5e0eb27fe66512a9435500e44cf5366b5e99e160fb506",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x10af8a30591fcee56127692d7346476bc68cd656",
+        "codeSize": 26246,
+        "deployer": "0x1c9361a01203a53876b8a200872fb0d8741a3e03",
+        "deploymentBlock": 124859582,
+        "deploymentTx": "0x4c1282c41a2696dd2cd1b92b63f4afbe3544e3ce0725b9c5dd33ccc9211b7f97",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x8e26aee18f3fac10104f982a37b4a4a7e728852c",
+        "codeSize": 36888,
+        "deployer": "0xf8f02963c14105962d2e30d9718d46355637871d",
+        "deploymentBlock": 124910893,
+        "deploymentTx": "0x9a534d205db21e7855e019d65ee363dff9d03c8cdb358a856aaf43327fd0c6e9",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0xaeca646bd05e23a7271c53a25ea06cd6fa40e8d8",
+        "codeSize": 35075,
+        "deployer": "0x8897b6626433e84aaf139fcc5e030f7fb0cc7bdd",
+        "deploymentBlock": 124955836,
+        "deploymentTx": "0x21b4e8a6b0cd288b2153ea46095f176bf8fc2309388b737c11c7a9bb7f6f12ff",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0xac32001c28167914f4f8f35e90218671384da5ff",
+        "codeSize": 26806,
+        "deployer": "0x1e1f66eaea8320164391a5e566669ebc50f0c444",
+        "deploymentBlock": 125026376,
+        "deploymentTx": "0xc83726e67b85fd6bf21a0c451a1a1a27f0425d0d87cbc83ce8c1d21e33e72924",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0xcf8752474ff4fdadc4c27d02d05c0050e25ac54f",
+        "codeSize": 37006,
+        "deployer": "0x256ff38d3d199ef6bc0ba30dd06bcf34ffa457ea",
+        "deploymentBlock": 125032640,
+        "deploymentTx": "0x98e2f4c503ab834b1fba13414f20f59d9897b23bcc30149417aa52e21db9df45",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x0571434382c293e839768ed56a8f71783cf3e9ac",
+        "codeSize": 43922,
+        "deployer": "0xa71bae8c41263f07d40652dfa793627617bf2427",
+        "deploymentBlock": 125037557,
+        "deploymentTx": "0x48a7b7b14db95feb62bb22a6f3620db1986350db7054c4f868ded101c35408ad",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x2c3836bd10fced0857b1dd002b03425582b96e82",
+        "codeSize": 29356,
+        "deployer": "0x6365ad35fa0b50278048ba5ed30509b3178c737e",
+        "deploymentBlock": 125090160,
+        "deploymentTx": "0x402555d72db5a290ebc07b091211298132978015aa773f6703a2e3ea67e31fee",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0xa0e5d666526c954a1e584486b2d826207643d082",
+        "codeSize": 30626,
+        "deployer": "0x1e1f66eaea8320164391a5e566669ebc50f0c444",
+        "deploymentBlock": 125098571,
+        "deploymentTx": "0x0f0e743fbe616b34bce3872ba23c38890f52986aea84e46bfab83ba9101c5082",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0xfc5a331f77bb0edc11502b14260e4a2813853edf",
+        "codeSize": 37006,
+        "deployer": "0x256ff38d3d199ef6bc0ba30dd06bcf34ffa457ea",
+        "deploymentBlock": 125118208,
+        "deploymentTx": "0x59b89ea5174ec4f1709b6684c4ef41474904d1432556b1231a1d897e531a6443",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0xeb267e44ff624cc03d1b8b9851e1edf03835c70c",
+        "codeSize": 26112,
+        "deployer": "0x1c9361a01203a53876b8a200872fb0d8741a3e03",
+        "deploymentBlock": 125136428,
+        "deploymentTx": "0xf1a1660523068de571bd99a7622cade3867009771f6d3e570738426b4f950de3",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0xcae79c817ba8743c4d12a8afb6a3e791debb488c",
+        "codeSize": 43922,
+        "deployer": "0xb005e677ceda070716165d1a06e3acddb2fabf16",
+        "deploymentBlock": 125185292,
+        "deploymentTx": "0x23624998bea2628eb6f460f4ad6a95c3dde8f902d1358c658ac16a5256d198e0",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x0512a5f0e7747089d14e6f525189c5ba3dabb2e8",
+        "codeSize": 28131,
+        "deployer": "0xe7eb6410ed013f805f896f539331f83bd562f496",
+        "deploymentBlock": 125190664,
+        "deploymentTx": "0x59bf32582c55585322a9509a686ffe7432968d5bfb6f2bbaa759103fff0ad45d",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x27afa17ff1bffe901cdb5b8cf8276a33703bcdd3",
+        "codeSize": 37593,
+        "deployer": "0xf8f02963c14105962d2e30d9718d46355637871d",
+        "deploymentBlock": 125197187,
+        "deploymentTx": "0x4834ef7047d55eacbe0872e3fd5d309b13b09603f7032be6beb3d1c94383a1a3",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x8c1ccd77dc6fcb11764d511464ee25cfefbdbeb5",
+        "codeSize": 38918,
+        "deployer": "0xe7eb6410ed013f805f896f539331f83bd562f496",
+        "deploymentBlock": 125212475,
+        "deploymentTx": "0x782b27ea3625d0c39e8e8987391ebee60aa2d3084aaa751c87947eac61a33c65",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x223c1b8fdb2246e87b397813084c6906e4937c78",
+        "codeSize": 29504,
+        "deployer": "0x6365ad35fa0b50278048ba5ed30509b3178c737e",
+        "deploymentBlock": 125221097,
+        "deploymentTx": "0xe7a7610af2cc8a07f35c63d1b132d78e2e6a5eec1fdac06eaecfa2f337e0c139",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x69113d5f5456b141390f188553cc4a36b782a72f",
+        "codeSize": 27494,
+        "deployer": "0x5e9be709dc1a0c808501840b9267053903474ace",
+        "deploymentBlock": 125211101,
+        "deploymentTx": "0x45e95e54e0c0e6e44865962e93325112d1763fbc5a35ac32a25a2b90440c1c3c",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x9652048b43204156fc4a997b61010b6b999a7438",
+        "codeSize": 37006,
+        "deployer": "0x256ff38d3d199ef6bc0ba30dd06bcf34ffa457ea",
+        "deploymentBlock": 125253659,
+        "deploymentTx": "0x8d1a94c744606119e03ea9ffd27d58ee899f46f790e1c867884a284151142e5d",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x39eecb62873d47212e9c1e656c6efceeec5a81f0",
+        "codeSize": 45076,
+        "deployer": "0xc6dd15e523f53bf69bfe121556dba406c19c5005",
+        "deploymentBlock": 125269879,
+        "deploymentTx": "0x383d0ca06a94679f65b835e614af3834882f345524c08bea57b18f290044c44d",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0xde0b0bb6b8fd7e6c35355522233ba9fc041d6d9b",
+        "codeSize": 53322,
+        "deployer": "0xc6dd15e523f53bf69bfe121556dba406c19c5005",
+        "deploymentBlock": 125323501,
+        "deploymentTx": "0xf99a1de1aaff7c307e6e745a9bbc5e3a04dfb20124565472151558156db3137a",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0xb9110634a08dcef2bba5a7e550e05084ebb3431d",
+        "codeSize": 37006,
+        "deployer": "0x256ff38d3d199ef6bc0ba30dd06bcf34ffa457ea",
+        "deploymentBlock": 125339581,
+        "deploymentTx": "0x73162ab2de5fc584cbbaeeeb7f52e7cbb2589474d5cf7df594d21fd9b68a04de",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0xc19bc08716c1e67280ac387677171ca12137177d",
+        "codeSize": 33102,
+        "deployer": "0xc884bfd833c08a0073a1ed6098f331607d13ba55",
+        "deploymentBlock": 125335598,
+        "deploymentTx": "0x10e62804302a794ceaae1677a0522be8cb58b738b63d88ec5202061009b0a7f8",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0xfb6d19036976e935d76a2173d46f365eff8280a1",
+        "codeSize": 37006,
+        "deployer": "0x256ff38d3d199ef6bc0ba30dd06bcf34ffa457ea",
+        "deploymentBlock": 125440907,
+        "deploymentTx": "0xd7a814e9b5931c617419284a2e565826ec69ca99248ca71823602a76b7dce235",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x3bbd8efdeafab34f8767eea70909ac8e5e9465c1",
+        "codeSize": 53999,
+        "deployer": "0x3e083cfd0c1c739336a0939c96ab830849deb499",
+        "deploymentBlock": 125460734,
+        "deploymentTx": "0x874fde8c542fe0871c8e8bb20085c0889c1a1acf07c61c6175067a6d5068d27d",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0xa6896ac7ac6251580f91997a1e8f8d8855f5bed8",
+        "codeSize": 38406,
+        "initcodeBytes": 39080,
+        "deployer": "0xf8f02963c14105962d2e30d9718d46355637871d",
+        "deploymentBlock": 125484109,
+        "deploymentTx": "0x282d2418c6011a35f5d009bc0476bccd4e5cf418d7bb04f067132602310cca58",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x8a2474ef95c2e255d42c7daa3ecbdde54592b3a4",
+        "codeSize": 25955,
+        "deployer": "0xe5f53fb60a04873f8218ee4d0b4496aca0eba4a7",
+        "deploymentBlock": 125557400,
+        "deploymentTx": "0xcc6ad652141af58ce13d1970bb57aee6a135836cd79920dcf3dd2c36791b4733",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0xdbea827a1fd22834c50c344dc3dcc439a2b9b0fb",
+        "codeSize": 37006,
+        "deployer": "0x256ff38d3d199ef6bc0ba30dd06bcf34ffa457ea",
+        "deploymentBlock": 125609503,
+        "deploymentTx": "0xe790e34f24f1cfe94f56ff1f705941f0eb32fdcc6c132d5604d65d603ab7c15c",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x44b30587bc7086fae12d8ac0daa5d4f4b0be8ae0",
+        "codeSize": 41972,
+        "deployer": "0x5c3375730c1aa117d99013c607ead47e7a4a4fed",
+        "deploymentBlock": 125665434,
+        "deploymentTx": "0x6e81d342cd35dd3b59e577cbdd032cc9719b3f82d0d1cfae598deddb4760ffed",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x12d12ba3c0bec5ab5204f5fee4aa65bb3dd7ff67",
+        "codeSize": 37006,
+        "deployer": "0x256ff38d3d199ef6bc0ba30dd06bcf34ffa457ea",
+        "deploymentBlock": 125742914,
+        "deploymentTx": "0x90ec89e50b41fb1fa039266b4dd16d641773739da981a3c637d8b82e0d79b7c0",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0xf83c81c62c4cc1942003983919c03f5fd06d3eb4",
+        "codeSize": 127347,
+        "initcodeBytes": 127781,
+        "deployer": "0xa01e5634faa6242eb079c3d6d1b545d163659234",
+        "deploymentBlock": 125777095,
+        "deploymentTx": "0x63ef525c238fb9e9968610b8ddae98f1b391f287bf4ecc3da115384554dc20b8",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x7b6ca5026c49a53c4de3defcbd0e6d582c233135",
+        "codeSize": 29386,
+        "initcodeBytes": 29438,
+        "deployer": "0xa01e5634faa6242eb079c3d6d1b545d163659234",
+        "deploymentBlock": 125777069,
+        "deploymentTx": "0xd4511b2ffce0c1ef2a24d3d6216a55fcdc5db89838d126616cfdf9c85cb6dc78",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0xb62e386db275801ea710455b496f579925ecd031",
+        "codeSize": 30299,
+        "initcodeBytes": 30530,
+        "deployer": "0x75ff35f29003da66e09d79d12d845910522c192f",
+        "deploymentBlock": 125873625,
+        "deploymentTx": "0xc0922c7779cbdf73795c3d5c9be8a68d04df1e445fc6f68fd16f613a5e10b38f",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x5b32d80cb2b5a85e44ea23f4e7acb9af08c17d0d",
+        "codeSize": 37006,
+        "initcodeBytes": 37902,
+        "deployer": "0x256ff38d3d199ef6bc0ba30dd06bcf34ffa457ea",
+        "deploymentBlock": 125828699,
+        "deploymentTx": "0xcd6116a47c15ec000a3a809c6384a34b366f9bb220eaf66b10e301c0b890d81e",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x8bb9707a83719c45586a4a995c97bd4e022c26fd",
+        "codeSize": 30026,
+        "initcodeBytes": 30257,
+        "deployer": "0x75ff35f29003da66e09d79d12d845910522c192f",
+        "deploymentBlock": 125871571,
+        "deploymentTx": "0x402b5205c50448c33aeda9f8e46b5df9a0a5b37f9fec80035946f185c7e623fc",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x1995ec2c90337edd6a673226780ae4f647d62fc3",
+        "codeSize": 44512,
+        "initcodeBytes": 47894,
+        "deployer": "0x5c3375730c1aa117d99013c607ead47e7a4a4fed",
+        "deploymentBlock": 125899189,
+        "deploymentTx": "0x0aa90278db268709afb8c5498adc8d93dba47e8ee563fd4ad5a38254b9c2a862",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x3e6a1275cb5f9a2748d9c837300b6a2aef52dc08",
+        "codeSize": 48071,
+        "initcodeBytes": 48967,
+        "deployer": "0x256ff38d3d199ef6bc0ba30dd06bcf34ffa457ea",
+        "deploymentBlock": 125871120,
+        "deploymentTx": "0x1899b14a3a8d380578c73eaf6bb61ef2827faba115eb6ced237a4fd9035ff817",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x15881896ef2cf788a53ad8bae066a97446abac9b",
+        "codeSize": 48071,
+        "initcodeBytes": 48967,
+        "deployer": "0x256ff38d3d199ef6bc0ba30dd06bcf34ffa457ea",
+        "deploymentBlock": 125957002,
+        "deploymentTx": "0xab427ec2086e69f7ae7007a8bde22fd32ebd0e687e5b6313d00c88bba8e6082b",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0xe8d131a0fae9c526464ad4c4738db8f1b003e8c4",
+        "codeSize": 46580,
+        "initcodeBytes": 47470,
+        "deployer": "0xfe8e141fc0ece4a4c729cb1fec730b9828519c07",
+        "deploymentBlock": 126074914,
+        "deploymentTx": "0xcc2cb3f1bbcae0f3cc5d9d5dfc3f486161a7c59b81c7ccfae623731e9c3461be",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0xa0919efa452a9028c11132dd1efd9fa0ff21916d",
+        "codeSize": 43022,
+        "initcodeBytes": 43908,
+        "deployer": "0xe7eb6410ed013f805f896f539331f83bd562f496",
+        "deploymentBlock": 126097271,
+        "deploymentTx": "0x551a92e3cac6b1605a8c31396e9797153a453bdff881d7660abc5d8842b5079b",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x0e4f465428e2b6291daf2f6f6e4325e482ffd620",
+        "codeSize": 83747,
+        "initcodeBytes": 85296,
+        "deployer": "0x7296d0c5e3e3e936b149d2d418d1f7c1da1ad107",
+        "deploymentBlock": 126172803,
+        "deploymentTx": "0x66cb370659bd79d41e53d817644eb76c7b70e1b7657ebb99324bab3aa7c21fcb",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x163810d2ac7b1c35732e9f7fabfbd3fb9eeeb2d3",
+        "codeSize": 48071,
+        "initcodeBytes": 48967,
+        "deployer": "0x256ff38d3d199ef6bc0ba30dd06bcf34ffa457ea",
+        "deploymentBlock": 126088030,
+        "deploymentTx": "0xbd1dd21c32041b44a66dbc2fbf0c520d0489de822ac167019ebae46418b78487",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x57349dce541b8d46fcfad7c82b343a5afae184f5",
+        "codeSize": 36031,
+        "initcodeBytes": 36927,
+        "deployer": "0x8897b6626433e84aaf139fcc5e030f7fb0cc7bdd",
+        "deploymentBlock": 126190052,
+        "deploymentTx": "0x005fa5f7a73f2563f7facc4cf046c3ff623385a361dccce9b670056c88fa1103",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0xd15735f500de6b325a34ead3d7cb1bd49a6acf66",
+        "codeSize": 38549,
+        "initcodeBytes": 39475,
+        "deployer": "0x17a5d75c82fd5ca8910fe24a2d0be394230fd65a",
+        "deploymentBlock": 126190544,
+        "deploymentTx": "0x82931afa6987c95fb2b60e3c11aaaf4f0d794d909e77fd97e98a2d7021f2048c",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0xa11da1d883aeffe91a90c993f88981ed0b228986",
+        "codeSize": 36874,
+        "initcodeBytes": 37770,
+        "deployer": "0x8897b6626433e84aaf139fcc5e030f7fb0cc7bdd",
+        "deploymentBlock": 126266677,
+        "deploymentTx": "0x052c3685ef9889b61401dcdce2bbdc736c3ff593dd1f9ce989926aade4d2a3b4",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
+      },
+      {
+        "address": "0x3fea98e62781a37812fac26dee54f73845fadf45",
+        "codeSize": 48071,
+        "initcodeBytes": 48967,
+        "deployer": "0x256ff38d3d199ef6bc0ba30dd06bcf34ffa457ea",
+        "deploymentBlock": 126311002,
+        "deploymentTx": "0x7b13f414a400cbcc313f1db04e38a2f011ad375aadf65361ddadac5803f48801",
+        "firstSeenAt": "2026-11-29T11:35:26.654Z"
       }
     ],
     "sizeDistribution": [
@@ -12346,43 +12831,43 @@
         "label": "< 2KB",
         "minBytes": 0,
         "maxBytes": 2048,
-        "count": 12304
+        "count": 12365
       },
       {
         "label": "2-4KB",
         "minBytes": 2048,
         "maxBytes": 4096,
-        "count": 6093
+        "count": 6236
       },
       {
         "label": "4-8KB",
         "minBytes": 4096,
         "maxBytes": 8192,
-        "count": 10463
+        "count": 10856
       },
       {
         "label": "8-16KB",
         "minBytes": 8192,
         "maxBytes": 16384,
-        "count": 25195
+        "count": 25559
       },
       {
         "label": "16-24KB",
         "minBytes": 16384,
         "maxBytes": 24576,
-        "count": 3234
+        "count": 3470
       },
       {
         "label": "24-48KB",
         "minBytes": 24576,
         "maxBytes": 49152,
-        "count": 1047
+        "count": 1098
       },
       {
         "label": "48-128KB",
         "minBytes": 49152,
         "maxBytes": 131072,
-        "count": 353
+        "count": 360
       },
       {
         "label": "≥ 128KB",
@@ -12392,12 +12877,12 @@
       }
     ],
     "largestObservedSize": 131068,
-    "totalCodeBytes": 487282312,
-    "lastProcessedBlock": 124374100,
+    "totalCodeBytes": 502030581,
+    "lastProcessedBlock": 126379043,
     "earliestScannedBlock": 62466234,
     "initcode": {
-      "contractsAboveLimit": 336,
-      "contractsWithKnownSize": 29600,
+      "contractsAboveLimit": 338,
+      "contractsWithKnownSize": 30051,
       "largestObservedSize": 133274
     },
     "methodology": {
@@ -12420,10 +12905,10 @@
     "precompile": "0x0000000000000000000000000000000000001001",
     "selector": "0x3a61584e",
     "static": {
-      "contractsScanned": 58501,
-      "addressReferences": 1,
+      "contractsScanned": 59756,
+      "addressReferences": 3,
       "selectorReferences": 3,
-      "awareContracts": 4,
+      "awareContracts": 6,
       "contracts": [
         {
           "address": "0xeeb0cc6116c3382cfe6bce4881f26be54c4b370a",
@@ -12452,18 +12937,32 @@
           "hasSelectorReference": true,
           "codeSize": 13443,
           "deploymentBlock": 67972761
+        },
+        {
+          "address": "0xada8bbe01723bcb788f87cc4dc34a9d14092628f",
+          "hasAddressReference": true,
+          "hasSelectorReference": false,
+          "codeSize": 19476,
+          "deploymentBlock": 125202290
+        },
+        {
+          "address": "0x66fd2875338776ed95e1fc2ecb8afc9dc1bd0c3f",
+          "hasAddressReference": true,
+          "hasSelectorReference": false,
+          "codeSize": 22013,
+          "deploymentBlock": 125215061
         }
       ],
-      "lastProcessedBlock": 124374100
+      "lastProcessedBlock": 126379043
     },
     "runtime": {
       "sampleWindows": 25,
       "sampledBlocks": 1500,
       "rangeStart": 62466234,
-      "rangeEnd": 124425760,
+      "rangeEnd": 126423170,
       "callsObserved": 0,
       "uniqueCallersObserved": 0,
-      "lastSampledAt": "2026-11-22T11:45:35.542Z",
+      "lastSampledAt": "2026-11-29T11:37:00.205Z",
       "history": [
         {
           "timestamp": "2026-06-21T05:58:54.276Z",
@@ -12671,6 +13170,15 @@
           "rangeEnd": 124425760,
           "callsObserved": 0,
           "uniqueCallersObserved": 0
+        },
+        {
+          "timestamp": "2026-11-29T11:37:00.205Z",
+          "sampleWindows": 25,
+          "sampledBlocks": 1500,
+          "rangeStart": 62466234,
+          "rangeEnd": 126423170,
+          "callsObserved": 0,
+          "uniqueCallersObserved": 0
         }
       ]
     },
@@ -12694,8 +13202,8 @@
   "mip5": {
     "clz": {
       "opcodeByte": 30,
-      "contractsScanned": 58501,
-      "contractsWithOpcode": 4753,
+      "contractsScanned": 59756,
+      "contractsWithOpcode": 4830,
       "contracts": [
         {
           "address": "0xe0918b34130b9c65c7ab7863f3df9af8a8f5c411",
@@ -36461,9 +36969,394 @@
           "address": "0x0a62fab2c11e2d0862e5beb9cd5294c0a20a5e54",
           "codeSize": 7102,
           "deploymentBlock": 124372728
+        },
+        {
+          "address": "0x26f50f23e806a463e4a0c056b2328867b0e4a1c7",
+          "codeSize": 12112,
+          "deploymentBlock": 124417363
+        },
+        {
+          "address": "0xd199ab30a13e10cd701207721a025345bd34ba67",
+          "codeSize": 3605,
+          "deploymentBlock": 124504045
+        },
+        {
+          "address": "0xdafe18bfa7cd606a8987986aa357f846d6fa885a",
+          "codeSize": 20673,
+          "deploymentBlock": 124502780
+        },
+        {
+          "address": "0x541db9ae0b7d29fb99ddc87f4ccfe9a21ca6a338",
+          "codeSize": 11241,
+          "deploymentBlock": 124530146
+        },
+        {
+          "address": "0x5416428d3fa5eb69f71fe029490d51b07f2d0773",
+          "codeSize": 16682,
+          "deploymentBlock": 124583257
+        },
+        {
+          "address": "0x74bbaec108964941f92ed12062c82db80248b5ad",
+          "codeSize": 3138,
+          "deploymentBlock": 124543647
+        },
+        {
+          "address": "0xacba2f0fe311aaf4cc27bc3e2a7ce09b9c783b4e",
+          "codeSize": 12112,
+          "deploymentBlock": 124605222
+        },
+        {
+          "address": "0xf06d2930f972704e3b6a627f6b2adf3123fd415f",
+          "codeSize": 10676,
+          "deploymentBlock": 124611711
+        },
+        {
+          "address": "0xdd14ec20035934b3b4a93b58731e68edfed9d5ee",
+          "codeSize": 2488,
+          "deploymentBlock": 124638448
+        },
+        {
+          "address": "0x1e32de590cf1298cc4296974c67a351ea72b063a",
+          "codeSize": 127091,
+          "deploymentBlock": 124647817
+        },
+        {
+          "address": "0x6ac121975833373ed7ab62393cf7bc9790e6dbef",
+          "codeSize": 17028,
+          "deploymentBlock": 124673833
+        },
+        {
+          "address": "0x33fb74b6a8c8f82482769277caf9d53bfbdaa250",
+          "codeSize": 7404,
+          "deploymentBlock": 124693409
+        },
+        {
+          "address": "0xebe6679268b39d1891a412ca29d1e04c31f94205",
+          "codeSize": 2488,
+          "deploymentBlock": 124693909
+        },
+        {
+          "address": "0xfcf314cfdeb8f1857480108c8e51a996d58f6768",
+          "codeSize": 7824,
+          "deploymentBlock": 124694408
+        },
+        {
+          "address": "0xac174a618fedd9baee2377d610c91e6d950763fd",
+          "codeSize": 7673,
+          "deploymentBlock": 124695677
+        },
+        {
+          "address": "0xff10f5240e35f8bd145ec8cb0f323f2689a8b999",
+          "codeSize": 8428,
+          "deploymentBlock": 124707771
+        },
+        {
+          "address": "0x242c5d6b849bcd181dd88ce7221ae78b02912d6c",
+          "codeSize": 21490,
+          "deploymentBlock": 124698977
+        },
+        {
+          "address": "0x23495c181b9aa6db116120a47a22913f12659005",
+          "codeSize": 6678,
+          "deploymentBlock": 124707845
+        },
+        {
+          "address": "0xb00a4e03ae84b0a5c6c9c8f977f7f9abe3ec5246",
+          "codeSize": 8329,
+          "deploymentBlock": 124704707
+        },
+        {
+          "address": "0x1b5e936dff9970057f2ba38bbdc5800e813634d7",
+          "codeSize": 75819,
+          "deploymentBlock": 124763285
+        },
+        {
+          "address": "0x118c0dd546aa6f84a12fba48b5f4fb57e291ab5c",
+          "codeSize": 9418,
+          "deploymentBlock": 124798906
+        },
+        {
+          "address": "0x643ae9abca6c5ce8d47bb8953986211023d4b513",
+          "codeSize": 8753,
+          "deploymentBlock": 124821020
+        },
+        {
+          "address": "0xf52550f97787e75baaadb08f9ad15d58783d543a",
+          "codeSize": 4277,
+          "deploymentBlock": 124824457
+        },
+        {
+          "address": "0xa0a1353599d49f907ccbf388c52231c85fa8f5df",
+          "codeSize": 16681,
+          "deploymentBlock": 124847638
+        },
+        {
+          "address": "0xa4f783ee5652921adff43559fbad8b5efdb8b790",
+          "codeSize": 6837,
+          "deploymentBlock": 124888035
+        },
+        {
+          "address": "0x506500f6f46518ede75f6ba82bcf71f4f5c0f11d",
+          "codeSize": 11311,
+          "deploymentBlock": 125013620
+        },
+        {
+          "address": "0x936c442645242accaed3ffe0f203921876061cb3",
+          "codeSize": 24352,
+          "deploymentBlock": 125008884
+        },
+        {
+          "address": "0xe03373145b4a4290ed33fcaf3767add67b9cf894",
+          "codeSize": 4579,
+          "deploymentBlock": 125023163
+        },
+        {
+          "address": "0x3c4b206510d04b0fe932dccb2de30ee0312b81d0",
+          "codeSize": 23187,
+          "deploymentBlock": 125036984
+        },
+        {
+          "address": "0x0fb7b203965ddcf3a556d4bf28297db47ba43814",
+          "codeSize": 18283,
+          "deploymentBlock": 125043152
+        },
+        {
+          "address": "0xd6dda0a039f78899c58653d0f3cd662b67bc5c2f",
+          "codeSize": 18487,
+          "deploymentBlock": 125085970
+        },
+        {
+          "address": "0xa3dfa1f631fd5d1c0a6153576e5b5d724c3d9f53",
+          "codeSize": 22596,
+          "deploymentBlock": 125124554
+        },
+        {
+          "address": "0xd27a8ee75f20f04cdd2bb2a2a18b3b06f6081d66",
+          "codeSize": 6837,
+          "deploymentBlock": 125161524
+        },
+        {
+          "address": "0x3def2c3198d3a37d8f7f9ec92edc47993148a6b1",
+          "codeSize": 10301,
+          "deploymentBlock": 125180104
+        },
+        {
+          "address": "0x56482dd66e4db2ad1bba30180e9baddf54ea7b53",
+          "codeSize": 15114,
+          "deploymentBlock": 125213900
+        },
+        {
+          "address": "0x69113d5f5456b141390f188553cc4a36b782a72f",
+          "codeSize": 27494,
+          "deploymentBlock": 125211101
+        },
+        {
+          "address": "0xeb0fb869e90b76dfd0829ad7b97368f294842f26",
+          "codeSize": 6876,
+          "deploymentBlock": 125248941
+        },
+        {
+          "address": "0x8c63363dfe50d588d0f012189f6214a921a60dda",
+          "codeSize": 24326,
+          "deploymentBlock": 125248723
+        },
+        {
+          "address": "0x2395034803fa2e78ec5c9ad107f20f989146bc0e",
+          "codeSize": 21236,
+          "deploymentBlock": 125255648
+        },
+        {
+          "address": "0xad15c55dc57824ac07d09cb0ca616722e30ad851",
+          "codeSize": 11979,
+          "deploymentBlock": 125311844
+        },
+        {
+          "address": "0xdbc285296a51abaae720db944f970f91dfd023b2",
+          "codeSize": 11357,
+          "deploymentBlock": 125352992
+        },
+        {
+          "address": "0xce5e6f0df30e5884d4cdab55b9ba86c38eb6538b",
+          "codeSize": 9107,
+          "deploymentBlock": 125388572
+        },
+        {
+          "address": "0xa2ccf558925614d6219feda80fd7488032640694",
+          "codeSize": 1751,
+          "deploymentBlock": 125448310
+        },
+        {
+          "address": "0xa1aebf28f592a2bac83e12eb7d8bc0684dfb993d",
+          "codeSize": 23055,
+          "deploymentBlock": 125460932
+        },
+        {
+          "address": "0x6f79c363618056abb6b9dd12f70f5476f95ea3db",
+          "codeSize": 1751,
+          "deploymentBlock": 125491938
+        },
+        {
+          "address": "0xb817becba1c54048cdf7f59b344b875c483de6e0",
+          "codeSize": 372,
+          "deploymentBlock": 125499480
+        },
+        {
+          "address": "0xae83c4197ba1b8cf5ece9c2ef6d84f644d6ad94d",
+          "codeSize": 24429,
+          "deploymentBlock": 125532005
+        },
+        {
+          "address": "0x075add0d0e3c1511176d914780b17dd6ca3c6ea6",
+          "codeSize": 7440,
+          "deploymentBlock": 125588612
+        },
+        {
+          "address": "0x831db44d34829ed32c6730dc130e5db8b091b47c",
+          "codeSize": 16542,
+          "deploymentBlock": 125607817
+        },
+        {
+          "address": "0x559e464ec26f0abe2913c56e0ac1a35da1c9c2fb",
+          "codeSize": 6215,
+          "deploymentBlock": 125616042
+        },
+        {
+          "address": "0xff32016be13580569abd770d43575950a28963e1",
+          "codeSize": 6215,
+          "deploymentBlock": 125616041
+        },
+        {
+          "address": "0x7fa10e379082ac0e1a3d2ee16ae6a60c440741f4",
+          "codeSize": 11220,
+          "deploymentBlock": 125691017
+        },
+        {
+          "address": "0xf83c81c62c4cc1942003983919c03f5fd06d3eb4",
+          "codeSize": 127347,
+          "deploymentBlock": 125777095
+        },
+        {
+          "address": "0x7461c4a2466d4527473cb8822f8209ec41917d9b",
+          "codeSize": 17922,
+          "deploymentBlock": 125841615
+        },
+        {
+          "address": "0x3e95a964d059b5374ce95878fe035aa777a3876d",
+          "codeSize": 19581,
+          "deploymentBlock": 125841462
+        },
+        {
+          "address": "0xc3bcbcaadf612327558c0c8dd80cb43f60e708b8",
+          "codeSize": 130,
+          "deploymentBlock": 125873854
+        },
+        {
+          "address": "0x6a1e42efc58de6a9baca91f19175ce9871bd8cf5",
+          "codeSize": 130,
+          "deploymentBlock": 125873632
+        },
+        {
+          "address": "0x3e6a1275cb5f9a2748d9c837300b6a2aef52dc08",
+          "codeSize": 48071,
+          "deploymentBlock": 125871120
+        },
+        {
+          "address": "0xc8ae4df61f374458d01605a6f80d2ce3ba92a3ac",
+          "codeSize": 13520,
+          "deploymentBlock": 125912105
+        },
+        {
+          "address": "0x6dec7310d25635830c9fe2d6c2c33fa5b6dd2d1a",
+          "codeSize": 6373,
+          "deploymentBlock": 125917850
+        },
+        {
+          "address": "0xb7cf4802bbf3f4c4ff50b25a7ae1ffebf677e0e6",
+          "codeSize": 11289,
+          "deploymentBlock": 125964012
+        },
+        {
+          "address": "0x1f09c9927264ba42cb8346d1417f3b32966e96a6",
+          "codeSize": 542,
+          "deploymentBlock": 125967304
+        },
+        {
+          "address": "0x15881896ef2cf788a53ad8bae066a97446abac9b",
+          "codeSize": 48071,
+          "deploymentBlock": 125957002
+        },
+        {
+          "address": "0xc38ebe97e8b8683b728aefeff97260ea0eaf888b",
+          "codeSize": 4677,
+          "deploymentBlock": 125971710
+        },
+        {
+          "address": "0xa0919efa452a9028c11132dd1efd9fa0ff21916d",
+          "codeSize": 43022,
+          "deploymentBlock": 126097271
+        },
+        {
+          "address": "0x22331917e4aba3eb2949d5da26419a9174455494",
+          "codeSize": 7638,
+          "deploymentBlock": 126118969
+        },
+        {
+          "address": "0x0e4f465428e2b6291daf2f6f6e4325e482ffd620",
+          "codeSize": 83747,
+          "deploymentBlock": 126172803
+        },
+        {
+          "address": "0xce8bce3cf66cfdecd7fdb5c09a9f814d35b12a05",
+          "codeSize": 7047,
+          "deploymentBlock": 126094970
+        },
+        {
+          "address": "0x163810d2ac7b1c35732e9f7fabfbd3fb9eeeb2d3",
+          "codeSize": 48071,
+          "deploymentBlock": 126088030
+        },
+        {
+          "address": "0x5f9952e2c0a4052d3b6c24208b782aed9aaa29eb",
+          "codeSize": 5055,
+          "deploymentBlock": 126175781
+        },
+        {
+          "address": "0x517705a0f49aa2a1603971c6fafcf1325d1f3d9b",
+          "codeSize": 14466,
+          "deploymentBlock": 126198553
+        },
+        {
+          "address": "0x4611960e86e3c81acb01bf01c7077e0bce46d792",
+          "codeSize": 16966,
+          "deploymentBlock": 126225835
+        },
+        {
+          "address": "0x1d9487be5eefb6ff99df47ed9f0f3fcc9e387bc6",
+          "codeSize": 10015,
+          "deploymentBlock": 126289185
+        },
+        {
+          "address": "0x3fea98e62781a37812fac26dee54f73845fadf45",
+          "codeSize": 48071,
+          "deploymentBlock": 126311002
+        },
+        {
+          "address": "0x3c9f144637dc5b5001343a9213b1fb76f537a5fe",
+          "codeSize": 10217,
+          "deploymentBlock": 126359523
+        },
+        {
+          "address": "0x48dad7f49b7810dda68771c365775c03c30015ae",
+          "codeSize": 9746,
+          "deploymentBlock": 126359563
+        },
+        {
+          "address": "0x71c06d4b8c154e7e600cc9aed160bf7705724f0c",
+          "codeSize": 21900,
+          "deploymentBlock": 126374558
         }
       ],
-      "lastProcessedBlock": 124374100
+      "lastProcessedBlock": 126379043
     },
     "modexp": {
       "precompile": "0x0000000000000000000000000000000000000005",
