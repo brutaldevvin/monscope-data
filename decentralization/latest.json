@@ -1,10 +1,10 @@
 {
   "schema": "monscope.decentralization.v1",
-  "captured_at": "2026-11-29T07:53:26.591Z",
-  "snapshot_date": "2026-11-29",
+  "captured_at": "2026-12-06T08:02:45.823Z",
+  "snapshot_date": "2026-12-06",
   "provenance": {
     "methodology_version": "2026-06-01",
-    "generated_at": "2026-11-29T07:53:26.591Z",
+    "generated_at": "2026-12-06T08:02:45.823Z",
     "sources": [
       "monad staking precompile 0x0000000000000000000000000000000000001000",
       "validator-info registry (monad-developers/validator-info)",
@@ -12,28 +12,28 @@
       "foundation fleet (src/data/foundation-wallets.ts)"
     ]
   },
-  "epoch": 2528,
+  "epoch": 2568,
   "metrics": {
     "stake": {
-      "totalStakeMON": 22759710974.936176,
-      "meanStakeMON": 115531527.7915542,
-      "medianStakeMON": 77293428.00658743,
+      "totalStakeMON": 23367370122.844173,
+      "meanStakeMON": 118017020.82244532,
+      "medianStakeMON": 77112078.6149997,
       "minStakeMON": 35100000,
-      "maxStakeMON": 2243418610.4921417,
-      "gini": 0.33550444300076876,
-      "hhi": 163.97294211559455,
+      "maxStakeMON": 2174086069.9349594,
+      "gini": 0.3499853561601092,
+      "hhi": 160.58382408704185,
       "nakamoto": {
-        "liveness": 21,
-        "safety": 90
+        "liveness": 19,
+        "safety": 88
       },
       "shares": {
-        "top1": 9.85,
-        "top3": 16.05,
-        "top5": 19.76,
-        "top10": 25.61,
-        "top20": 33.26,
-        "top33": 41.15,
-        "top67": 58.1
+        "top1": 9.3,
+        "top3": 16.4,
+        "top5": 20.36,
+        "top10": 26.55,
+        "top20": 34.63,
+        "top33": 42.44,
+        "top67": 58.99
       },
       "buckets": [
         {
@@ -47,29 +47,29 @@
           "label": "25–50M MON",
           "minMON": 25000000,
           "maxMON": 50000000,
-          "count": 14,
-          "pct": 7.1
+          "count": 15,
+          "pct": 7.6
         },
         {
           "label": "50–100M MON",
           "minMON": 50000000,
           "maxMON": 100000000,
           "count": 112,
-          "pct": 56.9
+          "pct": 56.6
         },
         {
           "label": "100–250M MON",
           "minMON": 100000000,
           "maxMON": 250000000,
-          "count": 64,
-          "pct": 32.5
+          "count": 62,
+          "pct": 31.3
         },
         {
           "label": "250M–1B MON",
           "minMON": 250000000,
           "maxMON": 1000000000,
-          "count": 6,
-          "pct": 3
+          "count": 8,
+          "pct": 4
         },
         {
           "label": "≥ 1B MON",
@@ -81,19 +81,19 @@
       ]
     },
     "commission": {
-      "meanPct": 13.786802030456853,
+      "meanPct": 14.297979797979798,
       "medianPct": 15,
       "minPct": 0,
-      "maxPct": 15,
-      "atVdpCap": 169,
-      "atZero": 7,
+      "maxPct": 100,
+      "atVdpCap": 170,
+      "atZero": 6,
       "buckets": [
         {
           "label": "0%",
           "minPct": 0,
           "maxPct": 0.001,
-          "count": 7,
-          "pct": 3.6
+          "count": 6,
+          "pct": 3
         },
         {
           "label": "0–5%",
@@ -120,238 +120,245 @@
           "label": "15% (cap)",
           "minPct": 15,
           "maxPct": 15.001,
-          "count": 169,
-          "pct": 85.8
+          "count": 170,
+          "pct": 85.9
         },
         {
           "label": ">15%",
           "minPct": 15.001,
           "maxPct": 101,
-          "count": 0,
-          "pct": 0
+          "count": 1,
+          "pct": 0.5
         }
       ]
     },
     "active_set": {
-      "active": 197,
+      "active": 198,
       "pendingEntry": 0,
       "pendingExit": 0,
       "eligible": 0,
       "activeCap": 200
     },
     "geo": {
-      "uniqueCountries": 31,
+      "uniqueCountries": 32,
       "unknownCount": 0,
       "countries": [
         {
           "label": "United States",
           "code": "US",
-          "validatorCount": 50,
-          "stakeMON": 5221871396.757515,
-          "stakePct": 22.94
+          "validatorCount": 51,
+          "stakeMON": 5368368993.935313,
+          "stakePct": 22.97
         },
         {
           "label": "Germany",
           "code": "DE",
           "validatorCount": 32,
-          "stakeMON": 3836346497.4709826,
-          "stakePct": 16.86
+          "stakeMON": 4028178544.0377274,
+          "stakePct": 17.24
         },
         {
           "label": "The Netherlands",
           "code": "NL",
           "validatorCount": 12,
-          "stakeMON": 3528726272.9144096,
-          "stakePct": 15.5
-        },
-        {
-          "label": "Finland",
-          "code": "FI",
-          "validatorCount": 13,
-          "stakeMON": 1271086101.7682889,
-          "stakePct": 5.58
+          "stakeMON": 3481980788.0104003,
+          "stakePct": 14.9
         },
         {
           "label": "Singapore",
           "code": "SG",
           "validatorCount": 14,
-          "stakeMON": 1191356889.2296462,
-          "stakePct": 5.23
+          "stakeMON": 1295280673.1277418,
+          "stakePct": 5.54
+        },
+        {
+          "label": "Finland",
+          "code": "FI",
+          "validatorCount": 13,
+          "stakeMON": 1271426801.6269846,
+          "stakePct": 5.44
         },
         {
           "label": "Ireland",
           "code": "IE",
-          "validatorCount": 4,
-          "stakeMON": 871651319.5223205,
-          "stakePct": 3.83
+          "validatorCount": 3,
+          "stakeMON": 963699593.8591899,
+          "stakePct": 4.12
         },
         {
           "label": "France",
           "code": "FR",
           "validatorCount": 7,
-          "stakeMON": 731929714.027035,
-          "stakePct": 3.22
+          "stakeMON": 732150379.1670287,
+          "stakePct": 3.13
         },
         {
           "label": "Poland",
           "code": "PL",
           "validatorCount": 8,
-          "stakeMON": 656263948.7049749,
-          "stakePct": 2.88
+          "stakeMON": 655618900.5028739,
+          "stakePct": 2.81
         },
         {
           "label": "Sweden",
           "code": "SE",
           "validatorCount": 7,
-          "stakeMON": 570878141.9342537,
-          "stakePct": 2.51
+          "stakeMON": 570853317.9609059,
+          "stakePct": 2.44
         },
         {
           "label": "United Kingdom",
           "code": "GB",
           "validatorCount": 5,
-          "stakeMON": 561998265.1251354,
-          "stakePct": 2.47
+          "stakeMON": 560458917.1269348,
+          "stakePct": 2.4
         },
         {
           "label": "Austria",
           "code": "AT",
           "validatorCount": 7,
-          "stakeMON": 531296688.44783324,
-          "stakePct": 2.33
+          "stakeMON": 531571006.3677367,
+          "stakePct": 2.27
         },
         {
           "label": "Australia",
           "code": "AU",
           "validatorCount": 5,
-          "stakeMON": 463141457.00157297,
-          "stakePct": 2.03
+          "stakeMON": 523200967.5837822,
+          "stakePct": 2.24
         },
         {
           "label": "South Africa",
           "code": "ZA",
           "validatorCount": 4,
-          "stakeMON": 444799357.4355502,
-          "stakePct": 1.95
+          "stakeMON": 445425660.1478227,
+          "stakePct": 1.91
         },
         {
           "label": "Canada",
           "code": "CA",
           "validatorCount": 4,
-          "stakeMON": 412383990.15224445,
-          "stakePct": 1.81
+          "stakeMON": 413743608.2562711,
+          "stakePct": 1.77
         },
         {
           "label": "Slovakia",
           "code": "SK",
           "validatorCount": 2,
-          "stakeMON": 287459971.8018639,
-          "stakePct": 1.26
+          "stakeMON": 287696654.760119,
+          "stakePct": 1.23
         },
         {
           "label": "Japan",
           "code": "JP",
           "validatorCount": 3,
-          "stakeMON": 264203122.66374797,
-          "stakePct": 1.16
-        },
-        {
-          "label": "India",
-          "code": "IN",
-          "validatorCount": 2,
-          "stakeMON": 234095214.82755393,
-          "stakePct": 1.03
+          "stakeMON": 264718794.33949184,
+          "stakePct": 1.13
         },
         {
           "label": "Norway",
           "code": "NO",
           "validatorCount": 2,
-          "stakeMON": 224183572.700813,
-          "stakePct": 0.99
+          "stakeMON": 224114549.1197838,
+          "stakePct": 0.96
+        },
+        {
+          "label": "India",
+          "code": "IN",
+          "validatorCount": 2,
+          "stakeMON": 220407255.7203675,
+          "stakePct": 0.94
         },
         {
           "label": "Lithuania",
           "code": "LT",
           "validatorCount": 3,
-          "stakeMON": 220390637.51969823,
-          "stakePct": 0.97
+          "stakeMON": 220390707.63839823,
+          "stakePct": 0.94
         },
         {
           "label": "Brazil",
           "code": "BR",
           "validatorCount": 2,
-          "stakeMON": 163886328.68692046,
-          "stakePct": 0.72
+          "stakeMON": 164243341.48559368,
+          "stakePct": 0.7
         },
         {
           "label": "Romania",
           "code": "RO",
           "validatorCount": 1,
-          "stakeMON": 154388784.2833067,
-          "stakePct": 0.68
+          "stakeMON": 149520985.36762843,
+          "stakePct": 0.64
         },
         {
           "label": "South Korea",
           "code": "KR",
           "validatorCount": 1,
-          "stakeMON": 143297014.82197884,
-          "stakePct": 0.63
+          "stakeMON": 143049901.03895822,
+          "stakePct": 0.61
         },
         {
           "label": "Costa Rica",
           "code": "CR",
           "validatorCount": 1,
-          "stakeMON": 133544021.02401292,
-          "stakePct": 0.59
+          "stakeMON": 134261613.7908744,
+          "stakePct": 0.57
         },
         {
           "label": "Russia",
           "code": "RU",
           "validatorCount": 1,
-          "stakeMON": 113922818.28744449,
-          "stakePct": 0.5
+          "stakeMON": 113760824.2165745,
+          "stakePct": 0.49
         },
         {
           "label": "Italy",
           "code": "IT",
           "validatorCount": 1,
-          "stakeMON": 110620789.83803125,
-          "stakePct": 0.49
+          "stakeMON": 110620824.56846526,
+          "stakePct": 0.47
         },
         {
           "label": "Malta",
           "code": "MT",
           "validatorCount": 1,
-          "stakeMON": 77898434.0667683,
-          "stakePct": 0.34
+          "stakeMON": 77986428.81271528,
+          "stakePct": 0.33
+        },
+        {
+          "label": "Czechia",
+          "code": "CZ",
+          "validatorCount": 1,
+          "stakeMON": 76420811.81490526,
+          "stakePct": 0.33
         },
         {
           "label": "Spain",
           "code": "ES",
           "validatorCount": 1,
-          "stakeMON": 76153237.91997495,
+          "stakeMON": 76120754.75847767,
           "stakePct": 0.33
         },
         {
           "label": "United Arab Emirates",
           "code": "AE",
           "validatorCount": 1,
-          "stakeMON": 75913730.64754727,
+          "stakeMON": 75974106.56959613,
           "stakePct": 0.33
         },
         {
           "label": "Denmark",
           "code": "DK",
           "validatorCount": 1,
-          "stakeMON": 75823255.35474263,
-          "stakePct": 0.33
+          "stakeMON": 75924417.13150299,
+          "stakePct": 0.32
         },
         {
           "label": "Hong Kong",
           "code": "HK",
           "validatorCount": 1,
           "stakeMON": 75100000,
-          "stakePct": 0.33
+          "stakePct": 0.32
         },
         {
           "label": "Ukraine",
@@ -361,211 +368,211 @@
           "stakePct": 0.15
         }
       ],
-      "countryGini": 0.6507883711404094,
-      "topCountryPct": 22.94,
+      "countryGini": 0.6599040317028662,
+      "topCountryPct": 22.97,
       "countryNakamoto": 2,
       "providers": [
         {
           "label": "TeraSwitch Networks Inc.",
           "code": "AS20326",
           "validatorCount": 11,
-          "stakeMON": 3592671853.6867256,
-          "stakePct": 15.79
+          "stakeMON": 3547471799.274585,
+          "stakePct": 15.18
         },
         {
           "label": "OVH SAS",
           "code": "AS16276",
-          "validatorCount": 31,
-          "stakeMON": 3244442959.589624,
-          "stakePct": 14.26
+          "validatorCount": 32,
+          "stakeMON": 3444846148.742341,
+          "stakePct": 14.74
         },
         {
           "label": "Hetzner Online GmbH",
           "code": "AS24940",
           "validatorCount": 26,
-          "stakeMON": 2928689325.8818808,
-          "stakePct": 12.87
+          "stakeMON": 3009703216.3195095,
+          "stakePct": 12.88
         },
         {
           "label": "UAB \"Cherry Servers\"",
-          "code": "AS59642",
+          "code": "AS213896",
           "validatorCount": 27,
-          "stakeMON": 2465379716.434745,
-          "stakePct": 10.83
+          "stakeMON": 2553072639.6991262,
+          "stakePct": 10.93
         },
         {
           "label": "Latitude.sh",
           "code": "AS396356",
           "validatorCount": 15,
-          "stakeMON": 1522379025.0441115,
-          "stakePct": 6.69
+          "stakeMON": 1580203078.0321205,
+          "stakePct": 6.76
         },
         {
           "label": "Servers.com, Inc.",
           "code": "AS7979",
           "validatorCount": 5,
-          "stakeMON": 807914108.4568725,
+          "stakeMON": 828930261.1970975,
           "stakePct": 3.55
         },
         {
           "label": "Amazon.com, Inc.",
           "code": "AS16509",
           "validatorCount": 1,
-          "stakeMON": 649687104.0114702,
-          "stakePct": 2.85
+          "stakeMON": 818298443.80109,
+          "stakePct": 3.5
         },
         {
           "label": "Markley Network Services, LLC",
           "code": "AS398427",
           "validatorCount": 1,
-          "stakeMON": 524895757.6709625,
-          "stakePct": 2.31
+          "stakeMON": 566123879.855495,
+          "stakePct": 2.42
         },
         {
           "label": "velia.net Internetdienste GmbH",
           "code": "AS29066",
           "validatorCount": 7,
-          "stakeMON": 507150920.21521306,
-          "stakePct": 2.23
+          "stakeMON": 505936263.85539657,
+          "stakePct": 2.17
         },
         {
           "label": "MEVSPACE sp. z o.o.",
           "code": "AS201814",
           "validatorCount": 5,
-          "stakeMON": 433902898.57382524,
-          "stakePct": 1.91
+          "stakeMON": 433482910.63257504,
+          "stakePct": 1.86
         },
         {
           "label": "GTHost",
           "code": "AS63023",
           "validatorCount": 5,
-          "stakeMON": 376707835.6599762,
-          "stakePct": 1.66
+          "stakeMON": 376618922.8899739,
+          "stakePct": 1.61
         },
         {
           "label": "Nessus GmbH",
           "code": "AS47692",
           "validatorCount": 4,
-          "stakeMON": 344675401.83006656,
-          "stakePct": 1.51
+          "stakeMON": 344924237.55956256,
+          "stakePct": 1.48
         },
         {
           "label": "WebNX, Inc.",
           "code": "AS18450",
           "validatorCount": 4,
-          "stakeMON": 341051460.77468264,
-          "stakePct": 1.5
+          "stakeMON": 340679387.00403166,
+          "stakePct": 1.46
         },
         {
           "label": "Allnodes Inc",
           "code": "AS395201",
           "validatorCount": 3,
-          "stakeMON": 335769147.4952127,
-          "stakePct": 1.48
+          "stakeMON": 334773937.5297208,
+          "stakePct": 1.43
         },
         {
           "label": "Amarutu Technology Ltd",
           "code": "AS206264",
           "validatorCount": 4,
-          "stakeMON": 304379568.00658745,
-          "stakePct": 1.34
+          "stakeMON": 304894580.17271245,
+          "stakePct": 1.3
         },
         {
           "label": "Interserver, Inc",
           "code": "AS19318",
           "validatorCount": 4,
-          "stakeMON": 301717542.2492957,
-          "stakePct": 1.33
+          "stakeMON": 301742044.0593194,
+          "stakePct": 1.29
         },
         {
           "label": "VNET a.s.",
           "code": "AS29405",
           "validatorCount": 2,
-          "stakeMON": 287459971.8018639,
-          "stakePct": 1.26
+          "stakeMON": 287696654.760119,
+          "stakePct": 1.23
         },
         {
           "label": "iiNet Connect Pty Ltd",
           "code": "AS329360",
           "validatorCount": 2,
-          "stakeMON": 254050850.13669547,
-          "stakePct": 1.12
+          "stakeMON": 254084924.61276498,
+          "stakePct": 1.09
         },
         {
           "label": "ServeTheWorld AS",
           "code": "AS34989",
           "validatorCount": 2,
-          "stakeMON": 224183572.700813,
-          "stakePct": 0.99
+          "stakeMON": 224114549.1197838,
+          "stakePct": 0.96
         },
         {
           "label": "Limestone Networks, Inc.",
           "code": "AS46475",
           "validatorCount": 2,
-          "stakeMON": 213084657.76728824,
-          "stakePct": 0.94
+          "stakeMON": 213199499.03524792,
+          "stakePct": 0.91
         },
         {
           "label": "HOSTKEY B.V.",
           "code": "AS57043",
           "validatorCount": 2,
-          "stakeMON": 186774027.75800622,
-          "stakePct": 0.82
-        },
-        {
-          "label": "01NODE FUNDING SRL",
-          "code": "AS41536",
-          "validatorCount": 1,
-          "stakeMON": 154388784.2833067,
-          "stakePct": 0.68
+          "stakeMON": 186741579.32694292,
+          "stakePct": 0.8
         },
         {
           "label": "Michael Sebastian Schinzel trading as IP-Projects GmbH & Co. KG",
           "code": "AS48314",
           "validatorCount": 2,
-          "stakeMON": 151793545.5736246,
-          "stakePct": 0.67
+          "stakeMON": 151753530.1164427,
+          "stakePct": 0.65
         },
         {
           "label": "velia.net",
           "code": "AS30083",
           "validatorCount": 2,
-          "stakeMON": 151477416.18062598,
-          "stakePct": 0.67
+          "stakeMON": 151199059.11011168,
+          "stakePct": 0.65
+        },
+        {
+          "label": "01NODE FUNDING SRL",
+          "code": "AS41536",
+          "validatorCount": 1,
+          "stakeMON": 149520985.36762843,
+          "stakePct": 0.64
         },
         {
           "label": "Digiweb ltd",
           "code": "AS31122",
           "validatorCount": 2,
-          "stakeMON": 145400950.05809993,
-          "stakePct": 0.64
+          "stakeMON": 145401150.05809993,
+          "stakePct": 0.62
         },
         {
           "label": "DartPoints Operating Company, LLC",
           "code": "AS20355",
           "validatorCount": 1,
-          "stakeMON": 143439316.77340752,
-          "stakePct": 0.63
+          "stakeMON": 143318706.97302297,
+          "stakePct": 0.61
         },
         {
           "label": "Equinix (EMEA) Acquisition Enterprises B.V.",
           "code": "AS15830",
           "validatorCount": 1,
-          "stakeMON": 143297014.82197884,
-          "stakePct": 0.63
+          "stakeMON": 143049901.03895822,
+          "stakePct": 0.61
         },
         {
           "label": "Comunicaciones Metropolitanas METROCOM, S.A.",
           "code": "AS266853",
           "validatorCount": 1,
-          "stakeMON": 133544021.02401292,
-          "stakePct": 0.59
+          "stakeMON": 134261613.7908744,
+          "stakePct": 0.57
         },
         {
           "label": "ReliableSite.Net LLC",
           "code": "AS23470",
           "validatorCount": 1,
-          "stakeMON": 119020898.83318608,
+          "stakeMON": 121455858.95412454,
           "stakePct": 0.52
         },
         {
@@ -573,147 +580,147 @@
           "code": "AS328723",
           "validatorCount": 1,
           "stakeMON": 114820056.58223502,
-          "stakePct": 0.5
+          "stakePct": 0.49
         },
         {
           "label": "JSC Selectel",
           "code": "AS50340",
           "validatorCount": 1,
-          "stakeMON": 113922818.28744449,
-          "stakePct": 0.5
+          "stakeMON": 113760824.2165745,
+          "stakePct": 0.49
         },
         {
           "label": "uvensys GmbH",
           "code": "AS58010",
           "validatorCount": 1,
-          "stakeMON": 112754970.16167943,
-          "stakePct": 0.5
+          "stakeMON": 112656747.20483539,
+          "stakePct": 0.48
         },
         {
           "label": "IPAX GmbH",
           "code": "AS44133",
           "validatorCount": 2,
-          "stakeMON": 110842563.49044478,
-          "stakePct": 0.49
+          "stakeMON": 110848340.77794057,
+          "stakePct": 0.47
         },
         {
           "label": "Google Fiber Inc.",
           "code": "AS16591",
           "validatorCount": 1,
-          "stakeMON": 91334478.35346638,
-          "stakePct": 0.4
+          "stakeMON": 91761308.71227455,
+          "stakePct": 0.39
         },
         {
           "label": "Tier 4 Cloud Services",
           "code": "AS146943",
           "validatorCount": 1,
-          "stakeMON": 85538347.9568049,
-          "stakePct": 0.38
+          "stakeMON": 84159332.44729622,
+          "stakePct": 0.36
         },
         {
           "label": "KAUA REIS DA SILVA trading as BattleHost",
           "code": "AS210356",
           "validatorCount": 1,
-          "stakeMON": 80929560.974743,
-          "stakePct": 0.36
+          "stakeMON": 80929464.82520647,
+          "stakePct": 0.35
         },
         {
           "label": "Skoed Limited",
           "code": "AS200295",
           "validatorCount": 1,
-          "stakeMON": 77898434.0667683,
-          "stakePct": 0.34
-        },
-        {
-          "label": "Blacknight Internet Solutions Limited",
-          "code": "AS39122",
-          "validatorCount": 1,
-          "stakeMON": 76563265.4527505,
-          "stakePct": 0.34
-        },
-        {
-          "label": "Latitude.sh LTDA",
-          "code": "AS262287",
-          "validatorCount": 1,
-          "stakeMON": 76456721.09185767,
-          "stakePct": 0.34
-        },
-        {
-          "label": "Fusix Networks B.V.",
-          "code": "AS57866",
-          "validatorCount": 1,
-          "stakeMON": 76363476.12750554,
-          "stakePct": 0.34
-        },
-        {
-          "label": "Lucky Friday Labs, LLC",
-          "code": "AS27424",
-          "validatorCount": 1,
-          "stakeMON": 76111183.1138145,
-          "stakePct": 0.33
-        },
-        {
-          "label": "23M GmbH",
-          "code": "AS47447",
-          "validatorCount": 1,
-          "stakeMON": 76104483.52179861,
-          "stakePct": 0.33
-        },
-        {
-          "label": "WIIT AG",
-          "code": "AS24961",
-          "validatorCount": 1,
-          "stakeMON": 76033944.65286022,
+          "stakeMON": 77986428.81271528,
           "stakePct": 0.33
         },
         {
           "label": "Dimension Data",
           "code": "AS3741",
           "validatorCount": 1,
-          "stakeMON": 75928450.71661973,
+          "stakeMON": 76520678.95282267,
+          "stakePct": 0.33
+        },
+        {
+          "label": "Latitude.sh LTDA",
+          "code": "AS262287",
+          "validatorCount": 1,
+          "stakeMON": 76476863.79967886,
+          "stakePct": 0.33
+        },
+        {
+          "label": "Fusix Networks B.V.",
+          "code": "AS57866",
+          "validatorCount": 1,
+          "stakeMON": 76456668.7333834,
+          "stakePct": 0.33
+        },
+        {
+          "label": "ANAFRA a.s.",
+          "code": "AS201265",
+          "validatorCount": 1,
+          "stakeMON": 76420811.81490526,
+          "stakePct": 0.33
+        },
+        {
+          "label": "23M GmbH",
+          "code": "AS47447",
+          "validatorCount": 1,
+          "stakeMON": 76144700.68146993,
+          "stakePct": 0.33
+        },
+        {
+          "label": "Lucky Friday Labs, LLC",
+          "code": "AS27424",
+          "validatorCount": 1,
+          "stakeMON": 76118137.4060333,
+          "stakePct": 0.33
+        },
+        {
+          "label": "WIIT AG",
+          "code": "AS24961",
+          "validatorCount": 1,
+          "stakeMON": 76010605.76881714,
           "stakePct": 0.33
         },
         {
           "label": "Microsoft Corporation",
           "code": "AS8075",
           "validatorCount": 1,
-          "stakeMON": 75913730.64754727,
+          "stakeMON": 75974106.56959613,
           "stakePct": 0.33
         },
         {
           "label": "Bo data ApS",
           "code": "AS49974",
           "validatorCount": 1,
-          "stakeMON": 75823255.35474263,
-          "stakePct": 0.33
+          "stakeMON": 75924417.13150299,
+          "stakePct": 0.32
         },
         {
           "label": "Evolus IT Solutions GmbH",
           "code": "AS215120",
           "validatorCount": 1,
-          "stakeMON": 75778723.12732187,
-          "stakePct": 0.33
+          "stakeMON": 75798428.03023359,
+          "stakePct": 0.32
         },
         {
           "label": "Leaseweb Canada Inc.",
           "code": "AS32613",
           "validatorCount": 1,
-          "stakeMON": 75442521.47373572,
-          "stakePct": 0.33
+          "stakeMON": 75282101,
+          "stakePct": 0.32
         },
         {
           "label": "Eons Data Communications Limited",
           "code": "AS138997",
           "validatorCount": 1,
           "stakeMON": 75100000,
-          "stakePct": 0.33
+          "stakePct": 0.32
         },
         {
           "label": "FiberState, LLC",
           "code": "AS26042",
           "validatorCount": 1,
           "stakeMON": 35620336.487867445,
-          "stakePct": 0.16
+          "stakePct": 0.15
         },
         {
           "label": "PE Freehost",
@@ -723,7 +730,7 @@
           "stakePct": 0.15
         }
       ],
-      "topProviderPct": 15.79,
+      "topProviderPct": 15.18,
       "providerNakamoto": 3,
       "uniqueAsns": 57
     }
@@ -752,11 +759,11 @@
       "0x0638576e9aca1618302fb6215c5d88ac1d0753d7",
       "0xdd16b22d2f43d00fe75a5d8191634cb8279ad17d"
     ],
-    "totalStakeMON": 16090000000,
-    "validatorsReceiving": 193,
-    "foundationShareOfActiveStake": 70.98,
+    "totalStakeMON": 16165000000,
+    "validatorsReceiving": 194,
+    "foundationShareOfActiveStake": 69.17,
     "vulnerableValidatorCount": 158,
-    "majorityDependentCount": 183,
+    "majorityDependentCount": 181,
     "topRecipients": [
       {
         "validatorId": 186,
@@ -794,13 +801,6 @@
         "sharePctOfValidator": 99.9
       },
       {
-        "validatorId": 141,
-        "validatorName": "Artifact",
-        "stakeMON": 110000000,
-        "validatorTotalStakeMON": 110100928,
-        "sharePctOfValidator": 99.9
-      },
-      {
         "validatorId": 99,
         "validatorName": "Qubelabs",
         "stakeMON": 110000000,
@@ -808,10 +808,10 @@
         "sharePctOfValidator": 99.9
       },
       {
-        "validatorId": 20,
-        "validatorName": "Lemniscap",
+        "validatorId": 141,
+        "validatorName": "Artifact",
         "stakeMON": 110000000,
-        "validatorTotalStakeMON": 110100232,
+        "validatorTotalStakeMON": 110100928,
         "sharePctOfValidator": 99.9
       },
       {
@@ -825,8 +825,15 @@
         "validatorId": 38,
         "validatorName": "Moonlet",
         "stakeMON": 110000000,
-        "validatorTotalStakeMON": 110103083,
+        "validatorTotalStakeMON": 110103086,
         "sharePctOfValidator": 99.9
+      },
+      {
+        "validatorId": 212,
+        "validatorName": "CHAIN DIGITAL",
+        "stakeMON": 75000000,
+        "validatorTotalStakeMON": 75100001,
+        "sharePctOfValidator": 99.86
       }
     ]
   },
@@ -835,8 +842,8 @@
       "rank": 1,
       "id": 97,
       "name": "Backpack",
-      "stakeMON": 2243418610.4921417,
-      "sharePct": 9.86,
+      "stakeMON": 2174086069.9349594,
+      "sharePct": 9.3,
       "commissionPct": 5,
       "website": "https://backpack.exchange/",
       "x": "https://x.com/Backpack"
@@ -845,8 +852,8 @@
       "rank": 2,
       "id": 102,
       "name": "polkachu.com",
-      "stakeMON": 761229394.0027796,
-      "sharePct": 3.34,
+      "stakeMON": 841710372.2425735,
+      "sharePct": 3.6,
       "commissionPct": 0,
       "website": "https://www.polkachu.com",
       "x": "https://x.com/polka_chu"
@@ -855,8 +862,8 @@
       "rank": 3,
       "id": 165,
       "name": "Kraken",
-      "stakeMON": 649687104.0114702,
-      "sharePct": 2.85,
+      "stakeMON": 818298443.80109,
+      "sharePct": 3.5,
       "commissionPct": 15,
       "website": "https://www.kraken.com",
       "x": "https://x.com/krakenfx/"
@@ -865,58 +872,58 @@
       "rank": 4,
       "id": 92,
       "name": "CMS Holdings",
-      "stakeMON": 524895757.6709625,
-      "sharePct": 2.31,
+      "stakeMON": 566123879.855495,
+      "sharePct": 2.42,
       "commissionPct": 4,
       "website": "http://cmsholdings.io/",
       "x": "https://x.com/cmsholdings"
     },
     {
       "rank": 5,
-      "id": 123,
-      "name": "P2P.org 💙",
-      "stakeMON": 319609081.9905541,
-      "sharePct": 1.4,
-      "commissionPct": 15,
-      "website": "http://p2p.org/",
-      "x": "https://x.com/P2Pvalidator"
-    },
-    {
-      "rank": 6,
-      "id": 129,
-      "name": "Figment",
-      "stakeMON": 314971107.02680415,
-      "sharePct": 1.38,
-      "commissionPct": 15,
-      "website": "https://figment.io",
-      "x": "https://x.com/Figment_io"
-    },
-    {
-      "rank": 7,
-      "id": 179,
-      "name": "LeMonad",
-      "stakeMON": 291880297.5940101,
-      "sharePct": 1.28,
-      "commissionPct": 3,
-      "website": "https://lemonad.pro/",
-      "x": "https://x.com/LeMonad_pro"
-    },
-    {
-      "rank": 8,
       "id": 58,
       "name": "DELIGHT",
-      "stakeMON": 249035289.65424615,
-      "sharePct": 1.09,
+      "stakeMON": 359393189.9869625,
+      "sharePct": 1.54,
       "commissionPct": 0,
       "website": "https://delightlabs.io/",
       "x": "https://x.com/delightlabs_io"
     },
     {
+      "rank": 6,
+      "id": 123,
+      "name": "P2P.org 💙",
+      "stakeMON": 334793022.2471331,
+      "sharePct": 1.43,
+      "commissionPct": 15,
+      "website": "http://p2p.org/",
+      "x": "https://x.com/P2Pvalidator"
+    },
+    {
+      "rank": 7,
+      "id": 129,
+      "name": "Figment",
+      "stakeMON": 320133223.49532014,
+      "sharePct": 1.37,
+      "commissionPct": 15,
+      "website": "https://figment.io",
+      "x": "https://x.com/Figment_io"
+    },
+    {
+      "rank": 8,
+      "id": 179,
+      "name": "LeMonad",
+      "stakeMON": 292678410.512836,
+      "sharePct": 1.25,
+      "commissionPct": 3,
+      "website": "https://lemonad.pro/",
+      "x": "https://x.com/LeMonad_pro"
+    },
+    {
       "rank": 9,
       "id": 125,
       "name": "Blockdaemon",
-      "stakeMON": 243986278.00160143,
-      "sharePct": 1.07,
+      "stakeMON": 266175051.35159507,
+      "sharePct": 1.14,
       "commissionPct": 10,
       "website": "https://www.blockdaemon.com/",
       "x": "https://x.com/BlockdaemonHQ"
@@ -925,288 +932,288 @@
       "rank": 10,
       "id": 5,
       "name": "Alchemy",
-      "stakeMON": 231073905.47345647,
-      "sharePct": 1.02,
+      "stakeMON": 231306970.78439942,
+      "sharePct": 0.99,
       "commissionPct": 10,
       "website": "https://www.alchemy.com",
       "x": "https://x.com/Alchemy"
     },
     {
       "rank": 11,
+      "id": 231,
+      "name": "MonadVision",
+      "stakeMON": 227300213.71854654,
+      "sharePct": 0.97,
+      "commissionPct": 0,
+      "website": "https://blockvision.org",
+      "x": "https://x.com/blockvisionhq"
+    },
+    {
+      "rank": 12,
       "id": 3,
       "name": "gmonads.com",
-      "stakeMON": 223254333.75876272,
-      "sharePct": 0.98,
+      "stakeMON": 221656534.67742613,
+      "sharePct": 0.95,
       "commissionPct": 15,
       "website": "https://www.gmonads.com/",
       "x": "https://x.com/gmonads"
     },
     {
-      "rank": 12,
-      "id": 12,
-      "name": "Bitwise Onchain Solutions",
-      "stakeMON": 196252955.0048977,
-      "sharePct": 0.86,
-      "commissionPct": 15,
-      "website": "https://onchain.bitwiseinvestments.com",
-      "x": "https://x.com/Bitwise"
-    },
-    {
       "rank": 13,
-      "id": 182,
-      "name": "Water Cooler Studios",
-      "stakeMON": 193940433.61862832,
-      "sharePct": 0.85,
-      "commissionPct": 0,
-      "website": "https://www.wcs.tech",
-      "x": "https://x.com/0xwatercooler"
-    },
-    {
-      "rank": 14,
-      "id": 10,
-      "name": "Stakin by The Tie",
-      "stakeMON": 180540239.2578631,
-      "sharePct": 0.79,
-      "commissionPct": 10,
-      "website": "https://stakin.com/",
-      "x": "https://x.com/StakinOfficial"
-    },
-    {
-      "rank": 15,
-      "id": 55,
-      "name": "Stardust Staking",
-      "stakeMON": 172737206.95695105,
-      "sharePct": 0.76,
-      "commissionPct": 15,
-      "website": "https://starduststaking.com",
-      "x": "https://x.com/StardustStaking"
-    },
-    {
-      "rank": 16,
-      "id": 23,
-      "name": "Nansen | Stake to Stack Points",
-      "stakeMON": 170355176.95856002,
-      "sharePct": 0.75,
-      "commissionPct": 15,
-      "website": "https://www.nansen.ai",
-      "x": "https://x.com/nansen_ai"
-    },
-    {
-      "rank": 17,
-      "id": 72,
-      "name": "01node",
-      "stakeMON": 154388784.2833067,
-      "sharePct": 0.68,
-      "commissionPct": 15,
-      "website": "https://01node.com",
-      "x": "https://x.com/01node"
-    },
-    {
-      "rank": 18,
       "id": 11,
       "name": "MAVAN",
-      "stakeMON": 152891351.5865508,
-      "sharePct": 0.67,
+      "stakeMON": 213167325.43286392,
+      "sharePct": 0.91,
       "commissionPct": 10,
       "website": "https://www.bitminetech.io/",
       "x": "https://x.com/BitMNR"
     },
     {
-      "rank": 19,
-      "id": 76,
-      "name": "Luganodes",
-      "stakeMON": 148556866.87074903,
-      "sharePct": 0.65,
+      "rank": 14,
+      "id": 20,
+      "name": "Lemniscap",
+      "stakeMON": 196450421.67123824,
+      "sharePct": 0.84,
       "commissionPct": 15,
-      "website": "https://luganodes.com/",
-      "x": "https://x.com/luganodes"
+      "website": "https://lemniscap.com/",
+      "x": "https://x.com/lemniscap"
+    },
+    {
+      "rank": 15,
+      "id": 12,
+      "name": "Bitwise Onchain Solutions",
+      "stakeMON": 196375051.8209004,
+      "sharePct": 0.84,
+      "commissionPct": 15,
+      "website": "https://onchain.bitwiseinvestments.com",
+      "x": "https://x.com/Bitwise"
+    },
+    {
+      "rank": 16,
+      "id": 10,
+      "name": "Stakin by The Tie",
+      "stakeMON": 181905346.57733828,
+      "sharePct": 0.78,
+      "commissionPct": 10,
+      "website": "https://stakin.com/",
+      "x": "https://x.com/StakinOfficial"
+    },
+    {
+      "rank": 17,
+      "id": 55,
+      "name": "Stardust Staking",
+      "stakeMON": 172973888.19073513,
+      "sharePct": 0.74,
+      "commissionPct": 15,
+      "website": "https://starduststaking.com",
+      "x": "https://x.com/StardustStaking"
+    },
+    {
+      "rank": 18,
+      "id": 23,
+      "name": "Nansen | Stake to Stack Points",
+      "stakeMON": 171677585.1371153,
+      "sharePct": 0.73,
+      "commissionPct": 15,
+      "website": "https://www.nansen.ai",
+      "x": "https://x.com/nansen_ai"
+    },
+    {
+      "rank": 19,
+      "id": 166,
+      "name": "Goldsky",
+      "stakeMON": 157541048.78054553,
+      "sharePct": 0.67,
+      "commissionPct": 0,
+      "website": "https://goldsky.com/",
+      "x": "https://x.com/goldskyio"
     },
     {
       "rank": 20,
-      "id": 9,
-      "name": "Everstake",
-      "stakeMON": 147582746.66373974,
-      "sharePct": 0.65,
+      "id": 72,
+      "name": "01node",
+      "stakeMON": 149520985.3676284,
+      "sharePct": 0.64,
       "commissionPct": 15,
-      "website": "https://everstake.com/",
-      "x": "https://twitter.com/everstake_pool"
+      "website": "https://01node.com",
+      "x": "https://x.com/01node"
     },
     {
       "rank": 21,
       "id": 7,
       "name": "Staking4All",
-      "stakeMON": 147512641.54905158,
-      "sharePct": 0.65,
+      "stakeMON": 147562713.45326114,
+      "sharePct": 0.63,
       "commissionPct": 10,
       "website": "https://www.staking4all.org/",
       "x": "https://x.com/staking4all"
     },
     {
       "rank": 22,
+      "id": 9,
+      "name": "Everstake",
+      "stakeMON": 146505659.06455475,
+      "sharePct": 0.63,
+      "commissionPct": 15,
+      "website": "https://everstake.com/",
+      "x": "https://twitter.com/everstake_pool"
+    },
+    {
+      "rank": 23,
       "id": 6,
       "name": "ProStaking",
-      "stakeMON": 143439316.77340752,
-      "sharePct": 0.63,
+      "stakeMON": 143318706.97302297,
+      "sharePct": 0.61,
       "commissionPct": 15,
       "website": "https://prostaking.com/",
       "x": "https://x.com/ProStaking_"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "id": 4,
       "name": "B-Harvest",
-      "stakeMON": 143297014.82197884,
-      "sharePct": 0.63,
+      "stakeMON": 143049901.03895825,
+      "sharePct": 0.61,
       "commissionPct": 15,
       "website": "https://bharvest.io",
       "x": "https://x.com/B__Harvest"
     },
     {
-      "rank": 24,
+      "rank": 25,
       "id": 43,
       "name": "P-OPS Team",
-      "stakeMON": 142866382.27087104,
-      "sharePct": 0.63,
+      "stakeMON": 142852778.48414156,
+      "sharePct": 0.61,
       "commissionPct": 15,
       "website": "https://www.pops.one",
       "x": "https://x.com/POpsTeam1"
     },
     {
-      "rank": 25,
+      "rank": 26,
       "id": 221,
       "name": "Uphold",
-      "stakeMON": 141895807.69179,
-      "sharePct": 0.62,
+      "stakeMON": 142003220.25894526,
+      "sharePct": 0.61,
       "commissionPct": 15,
       "website": "https://uphold.com/en-us",
       "x": "https://x.com/UpholdInc"
     },
     {
-      "rank": 26,
+      "rank": 27,
       "id": 187,
       "name": "Kiln1",
-      "stakeMON": 141690157.6515048,
-      "sharePct": 0.62,
+      "stakeMON": 141670091.0316605,
+      "sharePct": 0.61,
       "commissionPct": 15,
       "website": "https://kiln.fi",
       "x": "https://x.com/Kiln_finance"
     },
     {
-      "rank": 27,
+      "rank": 28,
       "id": 227,
       "name": "Dirol Labs",
-      "stakeMON": 140694482.0096794,
-      "sharePct": 0.62,
+      "stakeMON": 140710371.97088027,
+      "sharePct": 0.6,
       "commissionPct": 15,
       "website": "https://dirol.io/",
       "x": "https://x.com/DirolLabsX"
     },
     {
-      "rank": 28,
+      "rank": 29,
       "id": 186,
       "name": "Etherfuse",
       "stakeMON": 140100051,
-      "sharePct": 0.62,
+      "sharePct": 0.6,
       "commissionPct": 15,
       "website": "https://www.etherfuse.com/",
       "x": "https://x.com/etherfuse"
     },
     {
-      "rank": 29,
+      "rank": 30,
       "id": 170,
       "name": "Triton one",
-      "stakeMON": 139590583.46722186,
-      "sharePct": 0.61,
+      "stakeMON": 139558251.46443412,
+      "sharePct": 0.6,
       "commissionPct": 10,
       "website": "https://triton.one",
       "x": "https://x.com/triton_one/"
     },
     {
-      "rank": 30,
+      "rank": 31,
+      "id": 76,
+      "name": "Luganodes",
+      "stakeMON": 136247923.27307126,
+      "sharePct": 0.58,
+      "commissionPct": 15,
+      "website": "https://luganodes.com/",
+      "x": "https://x.com/luganodes"
+    },
+    {
+      "rank": 32,
       "id": 154,
       "name": "forthenads",
-      "stakeMON": 133544021.02401292,
-      "sharePct": 0.59,
+      "stakeMON": 134261613.79087436,
+      "sharePct": 0.57,
       "commissionPct": 15,
       "website": "https://forthenads.xyz",
       "x": "https://x.com/forthenads"
     },
     {
-      "rank": 31,
-      "id": 166,
-      "name": "Goldsky",
-      "stakeMON": 128529586.76087578,
-      "sharePct": 0.56,
-      "commissionPct": 0,
-      "website": "https://goldsky.com/",
-      "x": "https://x.com/goldskyio"
-    },
-    {
-      "rank": 32,
-      "id": 181,
-      "name": "LI.FI",
-      "stakeMON": 126849413.63300955,
-      "sharePct": 0.56,
-      "commissionPct": 15,
-      "website": "https://li.fi/",
-      "x": "https://x.com/lifiprotocol"
-    },
-    {
       "rank": 33,
-      "id": 136,
-      "name": "Asymmetric Research",
-      "stakeMON": 126524779.69887947,
-      "sharePct": 0.56,
-      "commissionPct": 15,
-      "website": "https://asymmetric.re",
-      "x": "https://x.com/asymmetric_re"
-    },
-    {
-      "rank": 34,
       "id": 169,
       "name": "Gemini",
-      "stakeMON": 124170134.96482816,
+      "stakeMON": 128108208.98771411,
       "sharePct": 0.55,
       "commissionPct": 15,
       "website": "https://gemini.com/staking",
       "x": "https://x.com/Gemini"
     },
     {
-      "rank": 35,
-      "id": 231,
-      "name": "MonadVision",
-      "stakeMON": 122309897.635466,
+      "rank": 34,
+      "id": 181,
+      "name": "LI.FI",
+      "stakeMON": 127063394.42963213,
       "sharePct": 0.54,
-      "commissionPct": 0,
-      "website": "https://blockvision.org",
-      "x": "https://x.com/blockvisionhq"
+      "commissionPct": 15,
+      "website": "https://li.fi/",
+      "x": "https://x.com/lifiprotocol"
+    },
+    {
+      "rank": 35,
+      "id": 136,
+      "name": "Asymmetric Research",
+      "stakeMON": 126434680.67939983,
+      "sharePct": 0.54,
+      "commissionPct": 15,
+      "website": "https://asymmetric.re",
+      "x": "https://x.com/asymmetric_re"
     },
     {
       "rank": 36,
-      "id": 191,
-      "name": "BitCtrl",
-      "stakeMON": 119864452.80025099,
-      "sharePct": 0.53,
-      "commissionPct": 15,
-      "website": "https://www.bitctrl.io/",
-      "x": "https://x.com/BitCtrl_io"
-    },
-    {
-      "rank": 37,
       "id": 229,
       "name": "cortex-global",
-      "stakeMON": 119020898.83318608,
+      "stakeMON": 121455858.95412454,
       "sharePct": 0.52,
       "commissionPct": 10,
       "website": "https://www.cortexglobal.xyz/",
       "x": "https://x.com/Cortex_Global_"
     },
     {
+      "rank": 37,
+      "id": 191,
+      "name": "BitCtrl",
+      "stakeMON": 118412289.01865941,
+      "sharePct": 0.51,
+      "commissionPct": 15,
+      "website": "https://www.bitctrl.io/",
+      "x": "https://x.com/BitCtrl_io"
+    },
+    {
       "rank": 38,
       "id": 160,
       "name": "GalaxyDigital",
-      "stakeMON": 117593325.62524675,
-      "sharePct": 0.52,
+      "stakeMON": 117749356.46189302,
+      "sharePct": 0.5,
       "commissionPct": 5,
       "website": "https://www.galaxy.com/",
       "x": "https://x.com/galaxyhq"
@@ -1215,8 +1222,8 @@
       "rank": 39,
       "id": 78,
       "name": "Validation Cloud",
-      "stakeMON": 116894836.78266688,
-      "sharePct": 0.51,
+      "stakeMON": 116760104.70604157,
+      "sharePct": 0.5,
       "commissionPct": 15,
       "website": "https://www.validationcloud.io",
       "x": "https://x.com/validationcloud"
@@ -1225,8 +1232,8 @@
       "rank": 40,
       "id": 114,
       "name": "nadradar",
-      "stakeMON": 116444607.30383392,
-      "sharePct": 0.51,
+      "stakeMON": 116267657.95194244,
+      "sharePct": 0.5,
       "commissionPct": 15,
       "website": "https://nadradar.com",
       "x": "https://x.com/nad_radar"
@@ -1236,7 +1243,7 @@
       "id": 98,
       "name": "auri0x",
       "stakeMON": 114820056.58223502,
-      "sharePct": 0.5,
+      "sharePct": 0.49,
       "commissionPct": 15,
       "website": "https://auri0x.io",
       "x": "https://x.com/Auri_0x"
@@ -1245,8 +1252,8 @@
       "rank": 42,
       "id": 46,
       "name": "Spectrum Staking",
-      "stakeMON": 114722764.84491284,
-      "sharePct": 0.5,
+      "stakeMON": 114722766.56938393,
+      "sharePct": 0.49,
       "commissionPct": 15,
       "website": "https://spectrumstaking.net/",
       "x": "https://x.com/SpectrumStaking"
@@ -1255,38 +1262,38 @@
       "rank": 43,
       "id": 56,
       "name": "L0vd",
-      "stakeMON": 114080489.19334893,
-      "sharePct": 0.5,
-      "commissionPct": 0,
+      "stakeMON": 114011462.66275722,
+      "sharePct": 0.49,
+      "commissionPct": 15,
       "website": "https://l0vd.com/",
       "x": "https://x.com/L0vdstaking"
     },
     {
       "rank": 44,
-      "id": 157,
-      "name": "rskl",
-      "stakeMON": 113922818.28744449,
-      "sharePct": 0.5,
-      "commissionPct": 15,
-      "website": "https://rskl.xyz/",
-      "x": "https://x.com/rsklwtf"
-    },
-    {
-      "rank": 45,
       "id": 26,
       "name": "ContributionDAO",
-      "stakeMON": 113920127.23588412,
-      "sharePct": 0.5,
+      "stakeMON": 113763486.82920417,
+      "sharePct": 0.49,
       "commissionPct": 15,
       "website": "https://staking.contributiondao.com/",
       "x": "https://x.com/contributedao"
     },
     {
+      "rank": 45,
+      "id": 157,
+      "name": "rskl",
+      "stakeMON": 113760824.2165745,
+      "sharePct": 0.49,
+      "commissionPct": 15,
+      "website": "https://rskl.xyz/",
+      "x": "https://x.com/rsklwtf"
+    },
+    {
       "rank": 46,
       "id": 75,
       "name": "Laminated Labs",
-      "stakeMON": 113691100.95932955,
-      "sharePct": 0.5,
+      "stakeMON": 113642090.75535184,
+      "sharePct": 0.49,
       "commissionPct": 15,
       "website": "https://laminatedlabs.com/",
       "x": "https://x.com/LaminatedLabs"
@@ -1295,8 +1302,8 @@
       "rank": 47,
       "id": 152,
       "name": "stakefish",
-      "stakeMON": 113260199.81264524,
-      "sharePct": 0.5,
+      "stakeMON": 113262727.4316825,
+      "sharePct": 0.48,
       "commissionPct": 15,
       "website": "https://stake.fish",
       "x": "https://x.com/stakefish"
@@ -1305,31 +1312,31 @@
       "rank": 48,
       "id": 133,
       "name": "H2O Nodes",
-      "stakeMON": 112754970.16167942,
-      "sharePct": 0.5,
+      "stakeMON": 112656747.2048354,
+      "sharePct": 0.48,
       "commissionPct": 15,
       "website": "https://h2o-nodes.com/",
       "x": "https://x.com/H2oNodes"
     },
     {
       "rank": 49,
-      "id": 73,
-      "name": "1XP",
-      "stakeMON": 112265453.75670344,
-      "sharePct": 0.49,
+      "id": 146,
+      "name": "RockX",
+      "stakeMON": 112037075.06895782,
+      "sharePct": 0.48,
       "commissionPct": 15,
-      "website": "https://1xp.com/",
-      "x": "https://x.com/1XP_Inc"
+      "website": "https://www.rockx.com/",
+      "x": "https://x.com/rockx_official"
     },
     {
       "rank": 50,
-      "id": 172,
-      "name": "Allnodes",
-      "stakeMON": 111990880.05265327,
-      "sharePct": 0.49,
-      "commissionPct": 10,
-      "website": "https://www.allnodes.com",
-      "x": "https://x.com/allnodes"
+      "id": 73,
+      "name": "1XP",
+      "stakeMON": 111991486.00125098,
+      "sharePct": 0.48,
+      "commissionPct": 15,
+      "website": "https://1xp.com/",
+      "x": "https://x.com/1XP_Inc"
     }
   ]
 }

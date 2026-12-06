@@ -2,28 +2,28 @@
   "schema": "monscope.foundation.v1",
   "provenance": {
     "methodology_version": "2026-06-01",
-    "generated_at": "2026-11-29T11:37:44.642Z",
+    "generated_at": "2026-12-06T11:26:51.180Z",
     "sources": [
       "monad staking precompile 0x0000000000000000000000000000000000001000",
       "foundation fleet (20 wallets, distributor 0xf12cea359512b8ccd5e7b33b3d308a174837250c)"
     ]
   },
-  "snapshot_date": "2026-11-29",
+  "snapshot_date": "2026-12-06",
   "distributor": "0xf12cea359512b8ccd5e7b33b3d308a174837250c",
   "fleet_hash": "sha256:713ad26e158c6d69",
   "walletCount": 20,
   "totalMFStakeMON": 16165000000,
-  "mfShareOfActivePct": 71,
+  "mfShareOfActivePct": 69.2,
   "validatorsReceiving": 194,
-  "majorityDependentCount": 184,
+  "majorityDependentCount": 181,
   "floorVulnerableCount": 158,
   "perValidator": [
     {
       "id": 123,
       "name": "P2P.org 💙",
-      "totalStakeMON": 323312840.43813723,
+      "totalStakeMON": 334781211.09158885,
       "mfStakeMON": 140000000,
-      "mfSharePct": 43.3,
+      "mfSharePct": 41.81,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": false,
       "contributions": [
@@ -36,9 +36,9 @@
     {
       "id": 10,
       "name": "Stakin by The Tie",
-      "totalStakeMON": 181689010.3543756,
+      "totalStakeMON": 181888151.90864286,
       "mfStakeMON": 140000000,
-      "mfSharePct": 77.05,
+      "mfSharePct": 76.97,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": false,
       "contributions": [
@@ -51,11 +51,11 @@
     {
       "id": 72,
       "name": "01node",
-      "totalStakeMON": 154189084.7670931,
+      "totalStakeMON": 149478458.04129684,
       "mfStakeMON": 140000000,
-      "mfSharePct": 90.79,
+      "mfSharePct": 93.65,
       "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": false,
+      "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
         {
           "wallet": "0xfb9683b11c6a93cedc69e62b6f9738e11cf9aef3",
@@ -64,24 +64,9 @@
       ]
     },
     {
-      "id": 221,
-      "name": "Uphold",
-      "totalStakeMON": 141895807.69179,
-      "mfStakeMON": 140000000,
-      "mfSharePct": 98.66,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x131f333782a83873d518ec0975abbc1bf07c7fa3",
-          "stakeMON": 140000000
-        }
-      ]
-    },
-    {
       "id": 43,
       "name": "P-OPS Team",
-      "totalStakeMON": 142852834.32949936,
+      "totalStakeMON": 142844766.9668734,
       "mfStakeMON": 140000000,
       "mfSharePct": 98,
       "mfWalletCount": 1,
@@ -94,11 +79,41 @@
       ]
     },
     {
+      "id": 221,
+      "name": "Uphold",
+      "totalStakeMON": 142003220.25894526,
+      "mfStakeMON": 140000000,
+      "mfSharePct": 98.58,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x131f333782a83873d518ec0975abbc1bf07c7fa3",
+          "stakeMON": 140000000
+        }
+      ]
+    },
+    {
+      "id": 227,
+      "name": "Dirol Labs",
+      "totalStakeMON": 140710371.9708803,
+      "mfStakeMON": 140000000,
+      "mfSharePct": 99.49,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0xe02556baa379a8fad78260e35236fc72a2e897af",
+          "stakeMON": 140000000
+        }
+      ]
+    },
+    {
       "id": 187,
       "name": "Kiln1",
-      "totalStakeMON": 141677764.85503942,
+      "totalStakeMON": 141661957.3902675,
       "mfStakeMON": 140000000,
-      "mfSharePct": 98.81,
+      "mfSharePct": 98.82,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -124,26 +139,11 @@
       ]
     },
     {
-      "id": 227,
-      "name": "Dirol Labs",
-      "totalStakeMON": 140694482.0096794,
-      "mfStakeMON": 140000000,
-      "mfSharePct": 99.5,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0xe02556baa379a8fad78260e35236fc72a2e897af",
-          "stakeMON": 140000000
-        }
-      ]
-    },
-    {
       "id": 5,
       "name": "Alchemy",
-      "totalStakeMON": 231086820.27222323,
+      "totalStakeMON": 231288237.38558283,
       "mfStakeMON": 130000000,
-      "mfSharePct": 56.25,
+      "mfSharePct": 56.2,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": false,
       "contributions": [
@@ -156,9 +156,9 @@
     {
       "id": 3,
       "name": "gmonads.com",
-      "totalStakeMON": 223285828.34456763,
+      "totalStakeMON": 221649366.8918512,
       "mfStakeMON": 130000000,
-      "mfSharePct": 58.22,
+      "mfSharePct": 58.65,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": false,
       "contributions": [
@@ -169,26 +169,11 @@
       ]
     },
     {
-      "id": 4,
-      "name": "B-Harvest",
-      "totalStakeMON": 143296125.3059814,
-      "mfStakeMON": 130000000,
-      "mfSharePct": 90.72,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": false,
-      "contributions": [
-        {
-          "wallet": "0xfb9683b11c6a93cedc69e62b6f9738e11cf9aef3",
-          "stakeMON": 130000000
-        }
-      ]
-    },
-    {
       "id": 7,
       "name": "Staking4All",
-      "totalStakeMON": 147501811.79053143,
+      "totalStakeMON": 147553666.01697317,
       "mfStakeMON": 130000000,
-      "mfSharePct": 88.13,
+      "mfSharePct": 88.1,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": false,
       "contributions": [
@@ -199,11 +184,26 @@
       ]
     },
     {
+      "id": 4,
+      "name": "B-Harvest",
+      "totalStakeMON": 143040850.49735317,
+      "mfStakeMON": 130000000,
+      "mfSharePct": 90.88,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": false,
+      "contributions": [
+        {
+          "wallet": "0xfb9683b11c6a93cedc69e62b6f9738e11cf9aef3",
+          "stakeMON": 130000000
+        }
+      ]
+    },
+    {
       "id": 6,
       "name": "ProStaking",
-      "totalStakeMON": 143437079.00070518,
+      "totalStakeMON": 143311538.60974964,
       "mfStakeMON": 130000000,
-      "mfSharePct": 90.63,
+      "mfSharePct": 90.71,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": false,
       "contributions": [
@@ -214,26 +214,11 @@
       ]
     },
     {
-      "id": 129,
-      "name": "Figment",
-      "totalStakeMON": 314975570.3772468,
-      "mfStakeMON": 110000000,
-      "mfSharePct": 34.92,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": false,
-      "contributions": [
-        {
-          "wallet": "0xaaa10c4d02b1774afb402890e3d311cf9e726e9a",
-          "stakeMON": 110000000
-        }
-      ]
-    },
-    {
       "id": 102,
       "name": "polkachu.com",
-      "totalStakeMON": 761499619.4534048,
+      "totalStakeMON": 837951685.7580885,
       "mfStakeMON": 110000000,
-      "mfSharePct": 14.44,
+      "mfSharePct": 13.12,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": false,
       "contributions": [
@@ -244,71 +229,11 @@
       ]
     },
     {
-      "id": 125,
-      "name": "Blockdaemon",
-      "totalStakeMON": 243990543.9022294,
+      "id": 129,
+      "name": "Figment",
+      "totalStakeMON": 320128823.8304321,
       "mfStakeMON": 110000000,
-      "mfSharePct": 45.08,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": false,
-      "contributions": [
-        {
-          "wallet": "0x0638576e9aca1618302fb6215c5d88ac1d0753d7",
-          "stakeMON": 110000000
-        }
-      ]
-    },
-    {
-      "id": 12,
-      "name": "Bitwise Onchain Solutions",
-      "totalStakeMON": 196269360.27424157,
-      "mfStakeMON": 110000000,
-      "mfSharePct": 56.04,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": false,
-      "contributions": [
-        {
-          "wallet": "0x294123afe9195652610e2320aeaae692a13f468c",
-          "stakeMON": 110000000
-        }
-      ]
-    },
-    {
-      "id": 76,
-      "name": "Luganodes",
-      "totalStakeMON": 148568109.03964204,
-      "mfStakeMON": 110000000,
-      "mfSharePct": 74.04,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": false,
-      "contributions": [
-        {
-          "wallet": "0xc0acbbc1a159e31a50062e2801f19b98f605fb75",
-          "stakeMON": 110000000
-        }
-      ]
-    },
-    {
-      "id": 11,
-      "name": "MAVAN",
-      "totalStakeMON": 152906878.95277578,
-      "mfStakeMON": 110000000,
-      "mfSharePct": 71.93,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": false,
-      "contributions": [
-        {
-          "wallet": "0xfb9683b11c6a93cedc69e62b6f9738e11cf9aef3",
-          "stakeMON": 110000000
-        }
-      ]
-    },
-    {
-      "id": 9,
-      "name": "Everstake",
-      "totalStakeMON": 147574500.857709,
-      "mfStakeMON": 110000000,
-      "mfSharePct": 74.53,
+      "mfSharePct": 34.36,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": false,
       "contributions": [
@@ -319,16 +244,76 @@
       ]
     },
     {
-      "id": 154,
-      "name": "forthenads",
-      "totalStakeMON": 133489084.48669031,
+      "id": 125,
+      "name": "Blockdaemon",
+      "totalStakeMON": 266170445.00866804,
       "mfStakeMON": 110000000,
-      "mfSharePct": 82.4,
+      "mfSharePct": 41.32,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": false,
       "contributions": [
         {
-          "wallet": "0x84e4a2066ef7d90f57f7c437d7e0aaeca6e21a63",
+          "wallet": "0x0638576e9aca1618302fb6215c5d88ac1d0753d7",
+          "stakeMON": 110000000
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "MAVAN",
+      "totalStakeMON": 213164523.3686547,
+      "mfStakeMON": 110000000,
+      "mfSharePct": 51.6,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": false,
+      "contributions": [
+        {
+          "wallet": "0xfb9683b11c6a93cedc69e62b6f9738e11cf9aef3",
+          "stakeMON": 110000000
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Bitwise Onchain Solutions",
+      "totalStakeMON": 196363636.5748789,
+      "mfStakeMON": 110000000,
+      "mfSharePct": 56.01,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": false,
+      "contributions": [
+        {
+          "wallet": "0x294123afe9195652610e2320aeaae692a13f468c",
+          "stakeMON": 110000000
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Lemniscap",
+      "totalStakeMON": 196450421.67123824,
+      "mfStakeMON": 110000000,
+      "mfSharePct": 55.99,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": false,
+      "contributions": [
+        {
+          "wallet": "0x123e92a6cdc3115d429dd42096f40495fd91d863",
+          "stakeMON": 110000000
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Everstake",
+      "totalStakeMON": 146487837.18714532,
+      "mfStakeMON": 110000000,
+      "mfSharePct": 75.09,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": false,
+      "contributions": [
+        {
+          "wallet": "0xaaa10c4d02b1774afb402890e3d311cf9e726e9a",
           "stakeMON": 110000000
         }
       ]
@@ -336,9 +321,9 @@
     {
       "id": 170,
       "name": "Triton one",
-      "totalStakeMON": 139594352.3208268,
+      "totalStakeMON": 139553627.73213577,
       "mfStakeMON": 110000000,
-      "mfSharePct": 78.79,
+      "mfSharePct": 78.82,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": false,
       "contributions": [
@@ -349,26 +334,26 @@
       ]
     },
     {
-      "id": 136,
-      "name": "Asymmetric Research",
-      "totalStakeMON": 126519477.49685812,
+      "id": 76,
+      "name": "Luganodes",
+      "totalStakeMON": 136244436.59004056,
       "mfStakeMON": 110000000,
-      "mfSharePct": 86.94,
+      "mfSharePct": 80.73,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": false,
       "contributions": [
         {
-          "wallet": "0xdd16b22d2f43d00fe75a5d8191634cb8279ad17d",
+          "wallet": "0xc0acbbc1a159e31a50062e2801f19b98f605fb75",
           "stakeMON": 110000000
         }
       ]
     },
     {
-      "id": 181,
-      "name": "LI.FI",
-      "totalStakeMON": 126856817.18806925,
+      "id": 154,
+      "name": "forthenads",
+      "totalStakeMON": 134512873.03753603,
       "mfStakeMON": 110000000,
-      "mfSharePct": 86.71,
+      "mfSharePct": 81.77,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": false,
       "contributions": [
@@ -379,13 +364,43 @@
       ]
     },
     {
+      "id": 181,
+      "name": "LI.FI",
+      "totalStakeMON": 127058685.18020964,
+      "mfStakeMON": 110000000,
+      "mfSharePct": 86.57,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": false,
+      "contributions": [
+        {
+          "wallet": "0x84e4a2066ef7d90f57f7c437d7e0aaeca6e21a63",
+          "stakeMON": 110000000
+        }
+      ]
+    },
+    {
+      "id": 136,
+      "name": "Asymmetric Research",
+      "totalStakeMON": 126427871.69186777,
+      "mfStakeMON": 110000000,
+      "mfSharePct": 87,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": false,
+      "contributions": [
+        {
+          "wallet": "0xdd16b22d2f43d00fe75a5d8191634cb8279ad17d",
+          "stakeMON": 110000000
+        }
+      ]
+    },
+    {
       "id": 229,
       "name": "cortex-global",
-      "totalStakeMON": 119174898.83318608,
+      "totalStakeMON": 121455858.95412454,
       "mfStakeMON": 110000000,
-      "mfSharePct": 92.3,
+      "mfSharePct": 90.56,
       "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
+      "fallsBelowFloorIfMFLeaves": false,
       "contributions": [
         {
           "wallet": "0x11489da8902369eb31e29d8a1b30a9f00947d5aa",
@@ -394,16 +409,16 @@
       ]
     },
     {
-      "id": 78,
-      "name": "Validation Cloud",
-      "totalStakeMON": 116875001.67619249,
+      "id": 114,
+      "name": "nadradar",
+      "totalStakeMON": 116256623.63791312,
       "mfStakeMON": 110000000,
-      "mfSharePct": 94.11,
+      "mfSharePct": 94.61,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
         {
-          "wallet": "0xfd5a009ddcc9777a000ed9eb742a1c4d898976fc",
+          "wallet": "0x84e4a2066ef7d90f57f7c437d7e0aaeca6e21a63",
           "stakeMON": 110000000
         }
       ]
@@ -424,24 +439,9 @@
       ]
     },
     {
-      "id": 114,
-      "name": "nadradar",
-      "totalStakeMON": 116417221.96374442,
-      "mfStakeMON": 110000000,
-      "mfSharePct": 94.48,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x84e4a2066ef7d90f57f7c437d7e0aaeca6e21a63",
-          "stakeMON": 110000000
-        }
-      ]
-    },
-    {
       "id": 46,
       "name": "Spectrum Staking",
-      "totalStakeMON": 114722764.97248189,
+      "totalStakeMON": 114722766.68785231,
       "mfStakeMON": 110000000,
       "mfSharePct": 95.88,
       "mfWalletCount": 1,
@@ -454,26 +454,11 @@
       ]
     },
     {
-      "id": 56,
-      "name": "L0vd",
-      "totalStakeMON": 114080623.11938873,
+      "id": 78,
+      "name": "Validation Cloud",
+      "totalStakeMON": 116752713.37259011,
       "mfStakeMON": 110000000,
-      "mfSharePct": 96.42,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x84e4a2066ef7d90f57f7c437d7e0aaeca6e21a63",
-          "stakeMON": 110000000
-        }
-      ]
-    },
-    {
-      "id": 157,
-      "name": "rskl",
-      "totalStakeMON": 113910536.48356456,
-      "mfStakeMON": 110000000,
-      "mfSharePct": 96.56,
+      "mfSharePct": 94.21,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -484,26 +469,11 @@
       ]
     },
     {
-      "id": 26,
-      "name": "ContributionDAO",
-      "totalStakeMON": 113914124.78717263,
+      "id": 56,
+      "name": "L0vd",
+      "totalStakeMON": 114002169.9884864,
       "mfStakeMON": 110000000,
-      "mfSharePct": 96.56,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0xa9b43b5cd76076d85ac548e73dafb9ebb2532f1c",
-          "stakeMON": 110000000
-        }
-      ]
-    },
-    {
-      "id": 75,
-      "name": "Laminated Labs",
-      "totalStakeMON": 113688225.98834655,
-      "mfStakeMON": 110000000,
-      "mfSharePct": 96.75,
+      "mfSharePct": 96.48,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -514,31 +484,46 @@
       ]
     },
     {
-      "id": 152,
-      "name": "stakefish",
-      "totalStakeMON": 113262107.25734569,
+      "id": 26,
+      "name": "ContributionDAO",
+      "totalStakeMON": 113758710.05046695,
       "mfStakeMON": 110000000,
-      "mfSharePct": 97.11,
+      "mfSharePct": 96.69,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
         {
-          "wallet": "0x294123afe9195652610e2320aeaae692a13f468c",
+          "wallet": "0xa9b43b5cd76076d85ac548e73dafb9ebb2532f1c",
           "stakeMON": 110000000
         }
       ]
     },
     {
-      "id": 73,
-      "name": "1XP",
-      "totalStakeMON": 112229417.73584706,
+      "id": 157,
+      "name": "rskl",
+      "totalStakeMON": 113753631.74142875,
       "mfStakeMON": 110000000,
-      "mfSharePct": 98.01,
+      "mfSharePct": 96.7,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
         {
-          "wallet": "0x294123afe9195652610e2320aeaae692a13f468c",
+          "wallet": "0xfd5a009ddcc9777a000ed9eb742a1c4d898976fc",
+          "stakeMON": 110000000
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "name": "Laminated Labs",
+      "totalStakeMON": 113635496.07964307,
+      "mfStakeMON": 110000000,
+      "mfSharePct": 96.8,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x84e4a2066ef7d90f57f7c437d7e0aaeca6e21a63",
           "stakeMON": 110000000
         }
       ]
@@ -546,9 +531,9 @@
     {
       "id": 133,
       "name": "H2O Nodes",
-      "totalStakeMON": 112754925.71518508,
+      "totalStakeMON": 112650200.48833199,
       "mfStakeMON": 110000000,
-      "mfSharePct": 97.55,
+      "mfSharePct": 97.64,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -559,11 +544,26 @@
       ]
     },
     {
+      "id": 152,
+      "name": "stakefish",
+      "totalStakeMON": 113257469.26200683,
+      "mfStakeMON": 110000000,
+      "mfSharePct": 97.12,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x294123afe9195652610e2320aeaae692a13f468c",
+          "stakeMON": 110000000
+        }
+      ]
+    },
+    {
       "id": 146,
       "name": "RockX",
-      "totalStakeMON": 111868467.9594913,
+      "totalStakeMON": 112028872.29045781,
       "mfStakeMON": 110000000,
-      "mfSharePct": 98.32,
+      "mfSharePct": 98.18,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -574,9 +574,24 @@
       ]
     },
     {
+      "id": 73,
+      "name": "1XP",
+      "totalStakeMON": 111979270.59689185,
+      "mfStakeMON": 110000000,
+      "mfSharePct": 98.23,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x294123afe9195652610e2320aeaae692a13f468c",
+          "stakeMON": 110000000
+        }
+      ]
+    },
+    {
       "id": 172,
       "name": "Allnodes",
-      "totalStakeMON": 111991221.04906744,
+      "totalStakeMON": 111985946.43942128,
       "mfStakeMON": 110000000,
       "mfSharePct": 98.22,
       "mfWalletCount": 1,
@@ -589,11 +604,26 @@
       ]
     },
     {
+      "id": 100,
+      "name": "ASXN",
+      "totalStakeMON": 111743911.79940845,
+      "mfStakeMON": 110000000,
+      "mfSharePct": 98.43,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x02004d41bdb94497d34cd603767e71d3127a6285",
+          "stakeMON": 110000000
+        }
+      ]
+    },
+    {
       "id": 94,
       "name": "TrustedPoint",
-      "totalStakeMON": 111985372.50214727,
+      "totalStakeMON": 111939430.03356107,
       "mfStakeMON": 110000000,
-      "mfSharePct": 98.22,
+      "mfSharePct": 98.26,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -606,9 +636,9 @@
     {
       "id": 159,
       "name": "InfStones",
-      "totalStakeMON": 111796913.12612276,
+      "totalStakeMON": 111743740.41287863,
       "mfStakeMON": 110000000,
-      "mfSharePct": 98.39,
+      "mfSharePct": 98.43,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -619,41 +649,11 @@
       ]
     },
     {
-      "id": 100,
-      "name": "ASXN",
-      "totalStakeMON": 111787956.43654269,
-      "mfStakeMON": 110000000,
-      "mfSharePct": 98.4,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x02004d41bdb94497d34cd603767e71d3127a6285",
-          "stakeMON": 110000000
-        }
-      ]
-    },
-    {
-      "id": 189,
-      "name": "Cointelegraph Decentralization Guardians",
-      "totalStakeMON": 111481419.96253633,
-      "mfStakeMON": 110000000,
-      "mfSharePct": 98.67,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0xaaa10c4d02b1774afb402890e3d311cf9e726e9a",
-          "stakeMON": 110000000
-        }
-      ]
-    },
-    {
       "id": 138,
       "name": "HashKey Cloud",
-      "totalStakeMON": 111564396.79564242,
+      "totalStakeMON": 111549603.94230779,
       "mfStakeMON": 110000000,
-      "mfSharePct": 98.59,
+      "mfSharePct": 98.61,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -664,11 +664,26 @@
       ]
     },
     {
+      "id": 189,
+      "name": "Cointelegraph Decentralization Guardians",
+      "totalStakeMON": 111510121.51245295,
+      "mfStakeMON": 110000000,
+      "mfSharePct": 98.64,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0xaaa10c4d02b1774afb402890e3d311cf9e726e9a",
+          "stakeMON": 110000000
+        }
+      ]
+    },
+    {
       "id": 144,
       "name": "Informal Systems",
-      "totalStakeMON": 111452768.78710917,
+      "totalStakeMON": 111388923.25633796,
       "mfStakeMON": 110000000,
-      "mfSharePct": 98.69,
+      "mfSharePct": 98.75,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -681,9 +696,9 @@
     {
       "id": 206,
       "name": "Decentra",
-      "totalStakeMON": 111190232.22827837,
+      "totalStakeMON": 111227842.78968401,
       "mfStakeMON": 110000000,
-      "mfSharePct": 98.92,
+      "mfSharePct": 98.89,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -694,9 +709,24 @@
       ]
     },
     {
+      "id": 106,
+      "name": "HoodRun",
+      "totalStakeMON": 111045799.59898868,
+      "mfStakeMON": 110000000,
+      "mfSharePct": 99.05,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0xe02556baa379a8fad78260e35236fc72a2e897af",
+          "stakeMON": 110000000
+        }
+      ]
+    },
+    {
       "id": 204,
       "name": "LootGO",
-      "totalStakeMON": 110620789.83803125,
+      "totalStakeMON": 110620824.56846526,
       "mfStakeMON": 110000000,
       "mfSharePct": 99.43,
       "mfWalletCount": 1,
@@ -711,9 +741,9 @@
     {
       "id": 31,
       "name": "StakingCabin",
-      "totalStakeMON": 110504920.14108095,
+      "totalStakeMON": 110515838.21008468,
       "mfStakeMON": 110000000,
-      "mfSharePct": 99.54,
+      "mfSharePct": 99.53,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -726,7 +756,7 @@
     {
       "id": 38,
       "name": "Moonlet",
-      "totalStakeMON": 110103083.72009219,
+      "totalStakeMON": 110103086.67925934,
       "mfStakeMON": 110000000,
       "mfSharePct": 99.9,
       "mfWalletCount": 1,
@@ -734,51 +764,6 @@
       "contributions": [
         {
           "wallet": "0xdd16b22d2f43d00fe75a5d8191634cb8279ad17d",
-          "stakeMON": 110000000
-        }
-      ]
-    },
-    {
-      "id": 106,
-      "name": "HoodRun",
-      "totalStakeMON": 111057412.56935768,
-      "mfStakeMON": 110000000,
-      "mfSharePct": 99.04,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0xe02556baa379a8fad78260e35236fc72a2e897af",
-          "stakeMON": 110000000
-        }
-      ]
-    },
-    {
-      "id": 141,
-      "name": "Artifact",
-      "totalStakeMON": 110100928.1702789,
-      "mfStakeMON": 110000000,
-      "mfSharePct": 99.9,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x5e5cd561c772968d739824ad834aecce78e878b4",
-          "stakeMON": 110000000
-        }
-      ]
-    },
-    {
-      "id": 20,
-      "name": "Lemniscap",
-      "totalStakeMON": 110100232.32839713,
-      "mfStakeMON": 110000000,
-      "mfSharePct": 99.9,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x123e92a6cdc3115d429dd42096f40495fd91d863",
           "stakeMON": 110000000
         }
       ]
@@ -799,16 +784,31 @@
       ]
     },
     {
-      "id": 143,
-      "name": "QuantNode",
-      "totalStakeMON": 110100058.22780594,
+      "id": 141,
+      "name": "Artifact",
+      "totalStakeMON": 110100928.1702789,
       "mfStakeMON": 110000000,
       "mfSharePct": 99.9,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
         {
-          "wallet": "0xa94bb28ba1d41598145110635450a3bda93e6f2c",
+          "wallet": "0x5e5cd561c772968d739824ad834aecce78e878b4",
+          "stakeMON": 110000000
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "name": "Qubelabs",
+      "totalStakeMON": 110100069.15914145,
+      "mfStakeMON": 110000000,
+      "mfSharePct": 99.9,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x123e92a6cdc3115d429dd42096f40495fd91d863",
           "stakeMON": 110000000
         }
       ]
@@ -829,16 +829,16 @@
       ]
     },
     {
-      "id": 99,
-      "name": "Qubelabs",
-      "totalStakeMON": 110100069.15914145,
+      "id": 143,
+      "name": "QuantNode",
+      "totalStakeMON": 110100058.22780594,
       "mfStakeMON": 110000000,
       "mfSharePct": 99.9,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
         {
-          "wallet": "0x123e92a6cdc3115d429dd42096f40495fd91d863",
+          "wallet": "0xa94bb28ba1d41598145110635450a3bda93e6f2c",
           "stakeMON": 110000000
         }
       ]
@@ -876,9 +876,9 @@
     {
       "id": 92,
       "name": "CMS Holdings",
-      "totalStakeMON": 524933974.79665214,
+      "totalStakeMON": 566090908.6662241,
       "mfStakeMON": 75000000,
-      "mfSharePct": 14.28,
+      "mfSharePct": 13.24,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": false,
       "contributions": [
@@ -891,9 +891,9 @@
     {
       "id": 58,
       "name": "DELIGHT",
-      "totalStakeMON": 249071467.9135818,
+      "totalStakeMON": 359391854.81847537,
       "mfStakeMON": 75000000,
-      "mfSharePct": 30.11,
+      "mfSharePct": 20.86,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": false,
       "contributions": [
@@ -904,11 +904,26 @@
       ]
     },
     {
+      "id": 231,
+      "name": "MonadVision",
+      "totalStakeMON": 227310793.47360688,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 32.99,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": false,
+      "contributions": [
+        {
+          "wallet": "0x02004d41bdb94497d34cd603767e71d3127a6285",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
       "id": 55,
       "name": "Stardust Staking",
-      "totalStakeMON": 172537742.21959156,
+      "totalStakeMON": 174613921.14629248,
       "mfStakeMON": 75000000,
-      "mfSharePct": 43.46,
+      "mfSharePct": 42.95,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": false,
       "contributions": [
@@ -921,9 +936,9 @@
     {
       "id": 23,
       "name": "Nansen | Stake to Stack Points",
-      "totalStakeMON": 170363292.95661741,
+      "totalStakeMON": 171660983.20482808,
       "mfStakeMON": 75000000,
-      "mfSharePct": 44.02,
+      "mfSharePct": 43.69,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": false,
       "contributions": [
@@ -936,9 +951,9 @@
     {
       "id": 166,
       "name": "Goldsky",
-      "totalStakeMON": 128529589.84937423,
+      "totalStakeMON": 157541048.7805455,
       "mfStakeMON": 75000000,
-      "mfSharePct": 58.35,
+      "mfSharePct": 47.6,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": false,
       "contributions": [
@@ -951,9 +966,9 @@
     {
       "id": 191,
       "name": "BitCtrl",
-      "totalStakeMON": 120065851.08744965,
+      "totalStakeMON": 118768834.88863383,
       "mfStakeMON": 75000000,
-      "mfSharePct": 62.46,
+      "mfSharePct": 63.14,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": false,
       "contributions": [
@@ -964,11 +979,11 @@
       ]
     },
     {
-      "id": 231,
-      "name": "MonadVision",
-      "totalStakeMON": 121764875.92829214,
+      "id": 160,
+      "name": "GalaxyDigital",
+      "totalStakeMON": 117738614.29583246,
       "mfStakeMON": 75000000,
-      "mfSharePct": 61.59,
+      "mfSharePct": 63.7,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": false,
       "contributions": [
@@ -979,11 +994,26 @@
       ]
     },
     {
-      "id": 160,
-      "name": "GalaxyDigital",
-      "totalStakeMON": 117601958.11901101,
+      "id": 93,
+      "name": "Quicknode",
+      "totalStakeMON": 101443180.8684685,
       "mfStakeMON": 75000000,
-      "mfSharePct": 63.77,
+      "mfSharePct": 73.93,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": false,
+      "contributions": [
+        {
+          "wallet": "0x6810126a16826718fa52deada7eb979335405406",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "name": "Silk Nodes",
+      "totalStakeMON": 91875555.05078332,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 81.63,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": false,
       "contributions": [
@@ -996,9 +1026,9 @@
     {
       "id": 162,
       "name": "Stake Shark",
-      "totalStakeMON": 91496941.50318718,
+      "totalStakeMON": 91677730.4620007,
       "mfStakeMON": 75000000,
-      "mfSharePct": 81.96,
+      "mfSharePct": 81.8,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": false,
       "contributions": [
@@ -1009,24 +1039,9 @@
       ]
     },
     {
-      "id": 93,
-      "name": "Quicknode",
-      "totalStakeMON": 101328999.11012769,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 74.01,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": false,
-      "contributions": [
-        {
-          "wallet": "0x6810126a16826718fa52deada7eb979335405406",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
       "id": 163,
       "name": "Chainflow",
-      "totalStakeMON": 86453458.25191012,
+      "totalStakeMON": 86453913.65441403,
       "mfStakeMON": 75000000,
       "mfSharePct": 86.75,
       "mfWalletCount": 1,
@@ -1041,11 +1056,11 @@
     {
       "id": 82,
       "name": "Huginn",
-      "totalStakeMON": 85555469.13695824,
+      "totalStakeMON": 84180735.35078546,
       "mfStakeMON": 75000000,
-      "mfSharePct": 87.66,
+      "mfSharePct": 89.09,
       "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": false,
+      "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
         {
           "wallet": "0xa94bb28ba1d41598145110635450a3bda93e6f2c",
@@ -1054,26 +1069,11 @@
       ]
     },
     {
-      "id": 81,
-      "name": "Silk Nodes",
-      "totalStakeMON": 91333685.42576315,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 82.11,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": false,
-      "contributions": [
-        {
-          "wallet": "0x02004d41bdb94497d34cd603767e71d3127a6285",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
       "id": 109,
       "name": "zim.one",
-      "totalStakeMON": 83888544.85769516,
+      "totalStakeMON": 83651304.07722607,
       "mfStakeMON": 75000000,
-      "mfSharePct": 89.4,
+      "mfSharePct": 89.65,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -1084,56 +1084,11 @@
       ]
     },
     {
-      "id": 51,
-      "name": "The Workshop",
-      "totalStakeMON": 81367016.22736256,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 92.17,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x649ddcdf59b91f907c9150eacee70a7fa164ce86",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
-      "id": 113,
-      "name": "CroutonDigital",
-      "totalStakeMON": 82466000.06609078,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 90.94,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x6810126a16826718fa52deada7eb979335405406",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
-      "id": 195,
-      "name": "Cosmic Validator",
-      "totalStakeMON": 80975200.88141282,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 92.62,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0xa9b43b5cd76076d85ac548e73dafb9ebb2532f1c",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
       "id": 207,
       "name": "unityfarms",
-      "totalStakeMON": 82956767.71217749,
+      "totalStakeMON": 83313876.66038722,
       "mfStakeMON": 75000000,
-      "mfSharePct": 90.4,
+      "mfSharePct": 90.02,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -1144,9 +1099,54 @@
       ]
     },
     {
+      "id": 113,
+      "name": "CroutonDigital",
+      "totalStakeMON": 82758975.71643965,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 90.62,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x6810126a16826718fa52deada7eb979335405406",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "name": "The Workshop",
+      "totalStakeMON": 81325761.56469648,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 92.22,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x649ddcdf59b91f907c9150eacee70a7fa164ce86",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 195,
+      "name": "Cosmic Validator",
+      "totalStakeMON": 81232516.11483976,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 92.32,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0xa9b43b5cd76076d85ac548e73dafb9ebb2532f1c",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
       "id": 105,
       "name": "StakeSquid",
-      "totalStakeMON": 80929560.974743,
+      "totalStakeMON": 80929464.82520647,
       "mfStakeMON": 75000000,
       "mfSharePct": 92.67,
       "mfWalletCount": 1,
@@ -1161,9 +1161,9 @@
     {
       "id": 110,
       "name": "Provalidator",
-      "totalStakeMON": 79797410.50157042,
+      "totalStakeMON": 79783384.18293425,
       "mfStakeMON": 75000000,
-      "mfSharePct": 93.98,
+      "mfSharePct": 94,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -1176,9 +1176,9 @@
     {
       "id": 91,
       "name": "Encapsulate",
-      "totalStakeMON": 80559243.00891629,
+      "totalStakeMON": 80381641.63163835,
       "mfStakeMON": 75000000,
-      "mfSharePct": 93.09,
+      "mfSharePct": 93.3,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -1189,11 +1189,26 @@
       ]
     },
     {
+      "id": 69,
+      "name": "0xHub",
+      "totalStakeMON": 79438727.09256136,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 94.41,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x131f333782a83873d518ec0975abbc1bf07c7fa3",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
       "id": 39,
       "name": "StakeCraft",
-      "totalStakeMON": 79131784.16724266,
+      "totalStakeMON": 79176790.5016678,
       "mfStakeMON": 75000000,
-      "mfSharePct": 94.77,
+      "mfSharePct": 94.72,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -1204,56 +1219,11 @@
       ]
     },
     {
-      "id": 45,
-      "name": "Imperator.co",
-      "totalStakeMON": 79092980.7876899,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 94.82,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0xa9b43b5cd76076d85ac548e73dafb9ebb2532f1c",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
-      "id": 69,
-      "name": "0xHub",
-      "totalStakeMON": 78712525.90196088,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 95.28,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x131f333782a83873d518ec0975abbc1bf07c7fa3",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
-      "id": 8,
-      "name": "DSRV",
-      "totalStakeMON": 78221571.30459507,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 95.88,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x131f333782a83873d518ec0975abbc1bf07c7fa3",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
       "id": 112,
       "name": "Proof Group",
-      "totalStakeMON": 78564803.01257692,
+      "totalStakeMON": 78530207.97043355,
       "mfStakeMON": 75000000,
-      "mfSharePct": 95.46,
+      "mfSharePct": 95.5,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -1264,9 +1234,54 @@
       ]
     },
     {
+      "id": 45,
+      "name": "Imperator.co",
+      "totalStakeMON": 79066483.484583,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 94.85,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0xa9b43b5cd76076d85ac548e73dafb9ebb2532f1c",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "DSRV",
+      "totalStakeMON": 78282730.24681565,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 95.8,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x131f333782a83873d518ec0975abbc1bf07c7fa3",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "name": "PathrockNetwork",
+      "totalStakeMON": 78268675.80357839,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 95.82,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x5e5cd561c772968d739824ad834aecce78e878b4",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
       "id": 48,
       "name": "Nodes.Guru",
-      "totalStakeMON": 78206587.54551907,
+      "totalStakeMON": 78212822.16475439,
       "mfStakeMON": 75000000,
       "mfSharePct": 95.89,
       "mfWalletCount": 1,
@@ -1279,61 +1294,16 @@
       ]
     },
     {
-      "id": 217,
-      "name": "InfraSingularity",
-      "totalStakeMON": 78098565.77179796,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 96.03,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x123e92a6cdc3115d429dd42096f40495fd91d863",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
-      "id": 42,
-      "name": "PathrockNetwork",
-      "totalStakeMON": 78247867.30076896,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 95.84,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x5e5cd561c772968d739824ad834aecce78e878b4",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
       "id": 139,
       "name": "blockscape",
-      "totalStakeMON": 78038668.24037835,
+      "totalStakeMON": 77662407.26823308,
       "mfStakeMON": 75000000,
-      "mfSharePct": 96.1,
+      "mfSharePct": 96.57,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
         {
           "wallet": "0x123e92a6cdc3115d429dd42096f40495fd91d863",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
-      "id": 29,
-      "name": "Node.Monster",
-      "totalStakeMON": 77638744.31061994,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 96.6,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x11489da8902369eb31e29d8a1b30a9f00947d5aa",
           "stakeMON": 75000000
         }
       ]
@@ -1341,9 +1311,24 @@
     {
       "id": 151,
       "name": "Simply Staking",
-      "totalStakeMON": 77901909.33913524,
+      "totalStakeMON": 77986587.9058249,
       "mfStakeMON": 75000000,
-      "mfSharePct": 96.27,
+      "mfSharePct": 96.17,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0xfb9683b11c6a93cedc69e62b6f9738e11cf9aef3",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "name": "LUX8 Validator",
+      "totalStakeMON": 77800335.89029518,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 96.4,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -1356,9 +1341,9 @@
     {
       "id": 53,
       "name": "d10s",
-      "totalStakeMON": 77598052.758253,
+      "totalStakeMON": 77683728.71737312,
       "mfStakeMON": 75000000,
-      "mfSharePct": 96.65,
+      "mfSharePct": 96.54,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -1369,11 +1354,26 @@
       ]
     },
     {
+      "id": 29,
+      "name": "Node.Monster",
+      "totalStakeMON": 77672492.8390794,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 96.55,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x11489da8902369eb31e29d8a1b30a9f00947d5aa",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
       "id": 37,
       "name": "LakeStake",
-      "totalStakeMON": 77560559.5988143,
+      "totalStakeMON": 77498345.81049763,
       "mfStakeMON": 75000000,
-      "mfSharePct": 96.69,
+      "mfSharePct": 96.77,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -1384,26 +1384,41 @@
       ]
     },
     {
-      "id": 130,
-      "name": "node101",
-      "totalStakeMON": 77507214.03868434,
+      "id": 28,
+      "name": "NodeStake",
+      "totalStakeMON": 77293384.19372556,
       "mfStakeMON": 75000000,
-      "mfSharePct": 96.76,
+      "mfSharePct": 97.03,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
         {
-          "wallet": "0x649ddcdf59b91f907c9150eacee70a7fa164ce86",
+          "wallet": "0x131f333782a83873d518ec0975abbc1bf07c7fa3",
           "stakeMON": 75000000
         }
       ]
     },
     {
-      "id": 28,
-      "name": "NodeStake",
-      "totalStakeMON": 77383245.468862,
+      "id": 217,
+      "name": "InfraSingularity",
+      "totalStakeMON": 77198359.2420309,
       "mfStakeMON": 75000000,
-      "mfSharePct": 96.92,
+      "mfSharePct": 97.15,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x123e92a6cdc3115d429dd42096f40495fd91d863",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "name": "CosmosSpaces",
+      "totalStakeMON": 77159168.4545081,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 97.2,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -1416,9 +1431,9 @@
     {
       "id": 126,
       "name": "amonstaker",
-      "totalStakeMON": 77232714.39626113,
+      "totalStakeMON": 77029268.29406811,
       "mfStakeMON": 75000000,
-      "mfSharePct": 97.1,
+      "mfSharePct": 97.36,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -1429,26 +1444,26 @@
       ]
     },
     {
-      "id": 111,
-      "name": "LUX8 Validator",
-      "totalStakeMON": 77285171.5029419,
+      "id": 101,
+      "name": "Swissstarnode",
+      "totalStakeMON": 77056646.00267039,
       "mfStakeMON": 75000000,
-      "mfSharePct": 97.04,
+      "mfSharePct": 97.33,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
         {
-          "wallet": "0xfb9683b11c6a93cedc69e62b6f9738e11cf9aef3",
+          "wallet": "0x5e5cd561c772968d739824ad834aecce78e878b4",
           "stakeMON": 75000000
         }
       ]
     },
     {
-      "id": 90,
-      "name": "Brightlystake",
-      "totalStakeMON": 77073798.92042817,
+      "id": 130,
+      "name": "node101",
+      "totalStakeMON": 77003929.35343331,
       "mfStakeMON": 75000000,
-      "mfSharePct": 97.3,
+      "mfSharePct": 97.39,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -1459,39 +1474,9 @@
       ]
     },
     {
-      "id": 193,
-      "name": "JustANode",
-      "totalStakeMON": 77055653.7848479,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 97.33,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x131f333782a83873d518ec0975abbc1bf07c7fa3",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
-      "id": 108,
-      "name": "CosmosSpaces",
-      "totalStakeMON": 77188032.8027609,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 97.16,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x131f333782a83873d518ec0975abbc1bf07c7fa3",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
       "id": 148,
       "name": "Finoa Consensus Services",
-      "totalStakeMON": 76999670.11218438,
+      "totalStakeMON": 77001817.85443142,
       "mfStakeMON": 75000000,
       "mfSharePct": 97.4,
       "mfWalletCount": 1,
@@ -1504,31 +1489,46 @@
       ]
     },
     {
-      "id": 89,
-      "name": "RHINO 🦏",
-      "totalStakeMON": 76908862.8414833,
+      "id": 90,
+      "name": "Brightlystake",
+      "totalStakeMON": 76980258.42305453,
       "mfStakeMON": 75000000,
-      "mfSharePct": 97.51,
+      "mfSharePct": 97.42,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
         {
-          "wallet": "0xaaa10c4d02b1774afb402890e3d311cf9e726e9a",
+          "wallet": "0x649ddcdf59b91f907c9150eacee70a7fa164ce86",
           "stakeMON": 75000000
         }
       ]
     },
     {
-      "id": 101,
-      "name": "Swissstarnode",
-      "totalStakeMON": 76974171.44298765,
+      "id": 167,
+      "name": "SenseiNode",
+      "totalStakeMON": 76981424.31341712,
       "mfStakeMON": 75000000,
-      "mfSharePct": 97.43,
+      "mfSharePct": 97.42,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
         {
-          "wallet": "0x5e5cd561c772968d739824ad834aecce78e878b4",
+          "wallet": "0x11489da8902369eb31e29d8a1b30a9f00947d5aa",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 193,
+      "name": "JustANode",
+      "totalStakeMON": 76958705.52947594,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 97.45,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x131f333782a83873d518ec0975abbc1bf07c7fa3",
           "stakeMON": 75000000
         }
       ]
@@ -1549,11 +1549,26 @@
       ]
     },
     {
+      "id": 89,
+      "name": "RHINO 🦏",
+      "totalStakeMON": 76853711.89391598,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 97.58,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0xaaa10c4d02b1774afb402890e3d311cf9e726e9a",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
       "id": 215,
       "name": "Pointgroup",
-      "totalStakeMON": 76719539.03850564,
+      "totalStakeMON": 76760233.17118129,
       "mfStakeMON": 75000000,
-      "mfSharePct": 97.75,
+      "mfSharePct": 97.7,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -1564,56 +1579,11 @@
       ]
     },
     {
-      "id": 134,
-      "name": "Republic",
-      "totalStakeMON": 76817962.43832262,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 97.63,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x84e4a2066ef7d90f57f7c437d7e0aaeca6e21a63",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
-      "id": 167,
-      "name": "SenseiNode",
-      "totalStakeMON": 76916344.9242065,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 97.5,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x11489da8902369eb31e29d8a1b30a9f00947d5aa",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
-      "id": 30,
-      "name": "Spider Node 🕷️",
-      "totalStakeMON": 76588774.44912189,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 97.92,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x294123afe9195652610e2320aeaae692a13f468c",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
       "id": 19,
       "name": "Natsai",
-      "totalStakeMON": 76694185.10674828,
+      "totalStakeMON": 76652236.08838123,
       "mfStakeMON": 75000000,
-      "mfSharePct": 97.79,
+      "mfSharePct": 97.84,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -1624,161 +1594,11 @@
       ]
     },
     {
-      "id": 196,
-      "name": "Unity Nodes",
-      "totalStakeMON": 76561762.44185404,
+      "id": 134,
+      "name": "Republic",
+      "totalStakeMON": 76548268.19943748,
       "mfStakeMON": 75000000,
-      "mfSharePct": 97.96,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x5e5cd561c772968d739824ad834aecce78e878b4",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
-      "id": 63,
-      "name": "coinblitz.pro",
-      "totalStakeMON": 76521912.7052354,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 98.01,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0xa70fe16d3c337b9ffab9c2af8704f768503a75d9",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
-      "id": 88,
-      "name": "Grassets",
-      "totalStakeMON": 76544856.98765129,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 97.98,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x131f333782a83873d518ec0975abbc1bf07c7fa3",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
-      "id": 66,
-      "name": "Stakely",
-      "totalStakeMON": 76493039.38882183,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 98.04,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x5e5cd561c772968d739824ad834aecce78e878b4",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
-      "id": 71,
-      "name": "TheHUB X Firstset",
-      "totalStakeMON": 76467268.05133052,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 98.08,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x649ddcdf59b91f907c9150eacee70a7fa164ce86",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
-      "id": 35,
-      "name": "DeSpread",
-      "totalStakeMON": 76473978.6019925,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 98.07,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0xfb9683b11c6a93cedc69e62b6f9738e11cf9aef3",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
-      "id": 21,
-      "name": "Redundex",
-      "totalStakeMON": 76457232.63636012,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 98.09,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x02004d41bdb94497d34cd603767e71d3127a6285",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
-      "id": 68,
-      "name": "cp0x_by_STAKRspace",
-      "totalStakeMON": 76468532.49407913,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 98.07,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x11489da8902369eb31e29d8a1b30a9f00947d5aa",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
-      "id": 194,
-      "name": "Paradise Nodes",
-      "totalStakeMON": 76430879.41604419,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 98.12,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0xdd16b22d2f43d00fe75a5d8191634cb8279ad17d",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
-      "id": 199,
-      "name": "TServices",
-      "totalStakeMON": 76442964.63857935,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 98.11,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x131f333782a83873d518ec0975abbc1bf07c7fa3",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
-      "id": 36,
-      "name": "Firstset",
-      "totalStakeMON": 76369310.06211913,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 98.2,
+      "mfSharePct": 97.97,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -1789,11 +1609,116 @@
       ]
     },
     {
+      "id": 30,
+      "name": "Spider Node 🕷️",
+      "totalStakeMON": 76648025.01823243,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 97.84,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x294123afe9195652610e2320aeaae692a13f468c",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "name": "coinblitz.pro",
+      "totalStakeMON": 76546053.37647037,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 97.98,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0xa70fe16d3c337b9ffab9c2af8704f768503a75d9",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 196,
+      "name": "Unity Nodes",
+      "totalStakeMON": 76521214.59615411,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 98.01,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x5e5cd561c772968d739824ad834aecce78e878b4",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "name": "StakeUs",
+      "totalStakeMON": 76510121.57059366,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 98.02,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x6810126a16826718fa52deada7eb979335405406",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "name": "Stakely",
+      "totalStakeMON": 76503112.36007357,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 98.03,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x5e5cd561c772968d739824ad834aecce78e878b4",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Redundex",
+      "totalStakeMON": 76477205.27872452,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 98.06,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x02004d41bdb94497d34cd603767e71d3127a6285",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 194,
+      "name": "Paradise Nodes",
+      "totalStakeMON": 76472872.2206462,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 98.07,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0xdd16b22d2f43d00fe75a5d8191634cb8279ad17d",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
       "id": 15,
       "name": "Staker Space",
-      "totalStakeMON": 76366053.29900452,
+      "totalStakeMON": 76454191.77596782,
       "mfStakeMON": 75000000,
-      "mfSharePct": 98.21,
+      "mfSharePct": 98.09,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -1804,31 +1729,76 @@
       ]
     },
     {
-      "id": 202,
-      "name": "MSC-Industries",
-      "totalStakeMON": 76244922.32122009,
+      "id": 88,
+      "name": "Grassets",
+      "totalStakeMON": 76416764.35552546,
       "mfStakeMON": 75000000,
-      "mfSharePct": 98.36,
+      "mfSharePct": 98.14,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
         {
-          "wallet": "0x123e92a6cdc3115d429dd42096f40495fd91d863",
+          "wallet": "0x131f333782a83873d518ec0975abbc1bf07c7fa3",
           "stakeMON": 75000000
         }
       ]
     },
     {
-      "id": 13,
-      "name": "kjnodes",
-      "totalStakeMON": 76271029.11817378,
+      "id": 71,
+      "name": "TheHUB X Firstset",
+      "totalStakeMON": 76397174.60213712,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 98.17,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x649ddcdf59b91f907c9150eacee70a7fa164ce86",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 199,
+      "name": "TServices",
+      "totalStakeMON": 76333499.94583638,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 98.25,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x131f333782a83873d518ec0975abbc1bf07c7fa3",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "name": "DeSpread",
+      "totalStakeMON": 76271333.79292455,
       "mfStakeMON": 75000000,
       "mfSharePct": 98.33,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
         {
-          "wallet": "0x6810126a16826718fa52deada7eb979335405406",
+          "wallet": "0xfb9683b11c6a93cedc69e62b6f9738e11cf9aef3",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "name": "cp0x_by_STAKRspace",
+      "totalStakeMON": 76268904.69547439,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 98.33,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x11489da8902369eb31e29d8a1b30a9f00947d5aa",
           "stakeMON": 75000000
         }
       ]
@@ -1849,6 +1819,21 @@
       ]
     },
     {
+      "id": 13,
+      "name": "kjnodes",
+      "totalStakeMON": 76232653.28351474,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 98.38,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x6810126a16826718fa52deada7eb979335405406",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
       "id": 87,
       "name": "Syncnode",
       "totalStakeMON": 76202103,
@@ -1864,71 +1849,11 @@
       ]
     },
     {
-      "id": 209,
-      "name": "GlobalStake",
-      "totalStakeMON": 76103380.40524827,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 98.55,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0xc0acbbc1a159e31a50062e2801f19b98f605fb75",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
-      "id": 198,
-      "name": "Metatarz",
-      "totalStakeMON": 76152629.27896297,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 98.48,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0xc0acbbc1a159e31a50062e2801f19b98f605fb75",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
-      "id": 83,
-      "name": "CertHum",
-      "totalStakeMON": 76068568.95171443,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 98.59,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x5e5cd561c772968d739824ad834aecce78e878b4",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
-      "id": 44,
-      "name": "BlackBlocks",
-      "totalStakeMON": 76111992.2479484,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 98.53,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0xa94bb28ba1d41598145110635450a3bda93e6f2c",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
       "id": 14,
       "name": "StarlightNode",
-      "totalStakeMON": 76072654.25861096,
+      "totalStakeMON": 76174977.77366929,
       "mfStakeMON": 75000000,
-      "mfSharePct": 98.58,
+      "mfSharePct": 98.45,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -1939,41 +1864,11 @@
       ]
     },
     {
-      "id": 86,
-      "name": "TTT VN",
-      "totalStakeMON": 76063965.52131669,
+      "id": 44,
+      "name": "BlackBlocks",
+      "totalStakeMON": 76142264.99291888,
       "mfStakeMON": 75000000,
-      "mfSharePct": 98.6,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0xe02556baa379a8fad78260e35236fc72a2e897af",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
-      "id": 135,
-      "name": "Tessellated",
-      "totalStakeMON": 76057934.97700688,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 98.6,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0xc0acbbc1a159e31a50062e2801f19b98f605fb75",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
-      "id": 103,
-      "name": "Validatus",
-      "totalStakeMON": 76032374.59986432,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 98.64,
+      "mfSharePct": 98.49,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -1984,9 +1879,129 @@
       ]
     },
     {
+      "id": 202,
+      "name": "MSC-Industries",
+      "totalStakeMON": 76128305.1526683,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 98.51,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x123e92a6cdc3115d429dd42096f40495fd91d863",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 198,
+      "name": "Metatarz",
+      "totalStakeMON": 76117082.04377325,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 98.53,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0xc0acbbc1a159e31a50062e2801f19b98f605fb75",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 209,
+      "name": "GlobalStake",
+      "totalStakeMON": 76114723.96287028,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 98.53,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0xc0acbbc1a159e31a50062e2801f19b98f605fb75",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "name": "TTT VN",
+      "totalStakeMON": 76110135.59771669,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 98.54,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0xe02556baa379a8fad78260e35236fc72a2e897af",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "name": "Firstset",
+      "totalStakeMON": 76093324.11692508,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 98.56,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x84e4a2066ef7d90f57f7c437d7e0aaeca6e21a63",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "name": "Validatus",
+      "totalStakeMON": 76006827.3666023,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 98.67,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0xa94bb28ba1d41598145110635450a3bda93e6f2c",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "name": "CertHum",
+      "totalStakeMON": 76044462.78646757,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 98.62,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x5e5cd561c772968d739824ad834aecce78e878b4",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 135,
+      "name": "Tessellated",
+      "totalStakeMON": 76004707.19444576,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 98.67,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0xc0acbbc1a159e31a50062e2801f19b98f605fb75",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
       "id": 50,
       "name": "[NODERS]",
-      "totalStakeMON": 76003142.78287773,
+      "totalStakeMON": 75999555.7823317,
       "mfStakeMON": 75000000,
       "mfSharePct": 98.68,
       "mfWalletCount": 1,
@@ -2001,14 +2016,59 @@
     {
       "id": 121,
       "name": "Talentum Labs",
-      "totalStakeMON": 76042117.36995457,
+      "totalStakeMON": 75990583.99888396,
       "mfStakeMON": 75000000,
-      "mfSharePct": 98.62,
+      "mfSharePct": 98.69,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
         {
           "wallet": "0x5e5cd561c772968d739824ad834aecce78e878b4",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "name": "CoinSummer Labs",
+      "totalStakeMON": 75981666.92669709,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 98.7,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x123e92a6cdc3115d429dd42096f40495fd91d863",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 145,
+      "name": "FP Validated",
+      "totalStakeMON": 75971120.37149157,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 98.72,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x0638576e9aca1618302fb6215c5d88ac1d0753d7",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 142,
+      "name": "Lavender.Five Nodes 🐝",
+      "totalStakeMON": 75980250.05515972,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 98.7,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0xa70fe16d3c337b9ffab9c2af8704f768503a75d9",
           "stakeMON": 75000000
         }
       ]
@@ -2029,26 +2089,11 @@
       ]
     },
     {
-      "id": 142,
-      "name": "Lavender.Five Nodes 🐝",
-      "totalStakeMON": 75962422.12517782,
+      "id": 190,
+      "name": "SpeedyNodes",
+      "totalStakeMON": 75924417.13150299,
       "mfStakeMON": 75000000,
-      "mfSharePct": 98.73,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0xa70fe16d3c337b9ffab9c2af8704f768503a75d9",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
-      "id": 60,
-      "name": "STAKEME",
-      "totalStakeMON": 75932895.23825331,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 98.77,
+      "mfSharePct": 98.78,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -2059,56 +2104,11 @@
       ]
     },
     {
-      "id": 74,
-      "name": "StakeUs",
-      "totalStakeMON": 75932668.0907697,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 98.77,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x6810126a16826718fa52deada7eb979335405406",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
-      "id": 119,
-      "name": "CoinSummer Labs",
-      "totalStakeMON": 75920997.93864225,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 98.78,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x123e92a6cdc3115d429dd42096f40495fd91d863",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
-      "id": 145,
-      "name": "FP Validated",
-      "totalStakeMON": 75917788.88966823,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 98.79,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x0638576e9aca1618302fb6215c5d88ac1d0753d7",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
       "id": 41,
       "name": "ITRocket",
-      "totalStakeMON": 75914049.95278154,
+      "totalStakeMON": 75883765.39884728,
       "mfStakeMON": 75000000,
-      "mfSharePct": 98.79,
+      "mfSharePct": 98.83,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -2119,11 +2119,26 @@
       ]
     },
     {
-      "id": 190,
-      "name": "SpeedyNodes",
-      "totalStakeMON": 75823255.35474263,
+      "id": 79,
+      "name": "Stakecito",
+      "totalStakeMON": 75795105.66201058,
       "mfStakeMON": 75000000,
-      "mfSharePct": 98.91,
+      "mfSharePct": 98.95,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x4545fd2135231bd9c4b39f3c082122c4789795da",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "name": "STAKEME",
+      "totalStakeMON": 75856192.4777549,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 98.87,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -2136,29 +2151,14 @@
     {
       "id": 96,
       "name": "NodesHub",
-      "totalStakeMON": 75781438.0801768,
+      "totalStakeMON": 75806638.47188166,
       "mfStakeMON": 75000000,
-      "mfSharePct": 98.96,
+      "mfSharePct": 98.93,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
         {
           "wallet": "0xc0acbbc1a159e31a50062e2801f19b98f605fb75",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
-      "id": 79,
-      "name": "Stakecito",
-      "totalStakeMON": 75781319.05359478,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 98.96,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x4545fd2135231bd9c4b39f3c082122c4789795da",
           "stakeMON": 75000000
         }
       ]
@@ -2179,41 +2179,11 @@
       ]
     },
     {
-      "id": 61,
-      "name": "Synergy Nodes",
-      "totalStakeMON": 75723786.09506035,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 99.04,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x4545fd2135231bd9c4b39f3c082122c4789795da",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
-      "id": 22,
-      "name": "Enigma",
-      "totalStakeMON": 75700942.78956474,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 99.07,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x5e5cd561c772968d739824ad834aecce78e878b4",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
       "id": 200,
       "name": "Phase Stake",
-      "totalStakeMON": 75703946.43319704,
+      "totalStakeMON": 75715702.59403293,
       "mfStakeMON": 75000000,
-      "mfSharePct": 99.07,
+      "mfSharePct": 99.05,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -2224,11 +2194,41 @@
       ]
     },
     {
+      "id": 22,
+      "name": "Enigma",
+      "totalStakeMON": 75681090.5964652,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 99.1,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x5e5cd561c772968d739824ad834aecce78e878b4",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "name": "Synergy Nodes",
+      "totalStakeMON": 75639985.25177003,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 99.15,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x4545fd2135231bd9c4b39f3c082122c4789795da",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
       "id": 197,
       "name": "POSTHUMAN",
-      "totalStakeMON": 75601347.4912986,
+      "totalStakeMON": 75586231.43601757,
       "mfStakeMON": 75000000,
-      "mfSharePct": 99.2,
+      "mfSharePct": 99.22,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -2241,9 +2241,9 @@
     {
       "id": 183,
       "name": "Forest Staking",
-      "totalStakeMON": 75520499.14669642,
+      "totalStakeMON": 75502162.57919072,
       "mfStakeMON": 75000000,
-      "mfSharePct": 99.31,
+      "mfSharePct": 99.33,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -2256,9 +2256,9 @@
     {
       "id": 18,
       "name": "deNodes",
-      "totalStakeMON": 75467329.40345097,
+      "totalStakeMON": 75453804.43738194,
       "mfStakeMON": 75000000,
-      "mfSharePct": 99.38,
+      "mfSharePct": 99.39,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -2269,26 +2269,11 @@
       ]
     },
     {
-      "id": 192,
-      "name": "BlockPro",
-      "totalStakeMON": 75442521.47373572,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 99.41,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x6810126a16826718fa52deada7eb979335405406",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
       "id": 222,
       "name": "xLabs",
-      "totalStakeMON": 75439122.85694382,
+      "totalStakeMON": 75431072.17529626,
       "mfStakeMON": 75000000,
-      "mfSharePct": 99.41,
+      "mfSharePct": 99.42,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -2301,14 +2286,29 @@
     {
       "id": 117,
       "name": "Coinage x DAIC",
-      "totalStakeMON": 75437099.72723949,
+      "totalStakeMON": 75427790.64598104,
       "mfStakeMON": 75000000,
-      "mfSharePct": 99.42,
+      "mfSharePct": 99.43,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
         {
           "wallet": "0xfd5a009ddcc9777a000ed9eb742a1c4d898976fc",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "name": "r93AX Nodes",
+      "totalStakeMON": 75426670.73199086,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 99.43,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0xc0acbbc1a159e31a50062e2801f19b98f605fb75",
           "stakeMON": 75000000
         }
       ]
@@ -2329,26 +2329,11 @@
       ]
     },
     {
-      "id": 115,
-      "name": "r93AX Nodes",
-      "totalStakeMON": 75421836.72861682,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 99.44,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0xc0acbbc1a159e31a50062e2801f19b98f605fb75",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
       "id": 67,
       "name": "Cassini",
-      "totalStakeMON": 75410735.14415021,
+      "totalStakeMON": 75399499.88738137,
       "mfStakeMON": 75000000,
-      "mfSharePct": 99.45,
+      "mfSharePct": 99.47,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -2361,7 +2346,7 @@
     {
       "id": 64,
       "name": "GO2Pro",
-      "totalStakeMON": 75390915.3138115,
+      "totalStakeMON": 75385353.06116073,
       "mfStakeMON": 75000000,
       "mfSharePct": 99.48,
       "mfWalletCount": 1,
@@ -2369,6 +2354,21 @@
       "contributions": [
         {
           "wallet": "0x0638576e9aca1618302fb6215c5d88ac1d0753d7",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 192,
+      "name": "BlockPro",
+      "totalStakeMON": 75282101,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 99.62,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x6810126a16826718fa52deada7eb979335405406",
           "stakeMON": 75000000
         }
       ]
@@ -2389,16 +2389,16 @@
       ]
     },
     {
-      "id": 213,
-      "name": "AiNodes",
-      "totalStakeMON": 75170586.9116309,
+      "id": 228,
+      "name": "OriginStake",
+      "totalStakeMON": 75201145.54952708,
       "mfStakeMON": 75000000,
-      "mfSharePct": 99.77,
+      "mfSharePct": 99.73,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
         {
-          "wallet": "0x5e5cd561c772968d739824ad834aecce78e878b4",
+          "wallet": "0x02004d41bdb94497d34cd603767e71d3127a6285",
           "stakeMON": 75000000
         }
       ]
@@ -2419,16 +2419,31 @@
       ]
     },
     {
-      "id": 203,
-      "name": "Blocash",
-      "totalStakeMON": 75101702,
+      "id": 213,
+      "name": "AiNodes",
+      "totalStakeMON": 75170586.9116309,
       "mfStakeMON": 75000000,
-      "mfSharePct": 99.86,
+      "mfSharePct": 99.77,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
         {
-          "wallet": "0x294123afe9195652610e2320aeaae692a13f468c",
+          "wallet": "0x5e5cd561c772968d739824ad834aecce78e878b4",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 137,
+      "name": "Hex Trust",
+      "totalStakeMON": 75141593,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 99.81,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0xfd5a009ddcc9777a000ed9eb742a1c4d898976fc",
           "stakeMON": 75000000
         }
       ]
@@ -2436,7 +2451,7 @@
     {
       "id": 40,
       "name": "DTEAM",
-      "totalStakeMON": 75103360.31822357,
+      "totalStakeMON": 75103364.65264483,
       "mfStakeMON": 75000000,
       "mfSharePct": 99.86,
       "mfWalletCount": 1,
@@ -2464,16 +2479,16 @@
       ]
     },
     {
-      "id": 137,
-      "name": "Hex Trust",
-      "totalStakeMON": 75141593,
+      "id": 203,
+      "name": "Blocash",
+      "totalStakeMON": 75101702,
       "mfStakeMON": 75000000,
-      "mfSharePct": 99.81,
+      "mfSharePct": 99.86,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
         {
-          "wallet": "0xfd5a009ddcc9777a000ed9eb742a1c4d898976fc",
+          "wallet": "0x294123afe9195652610e2320aeaae692a13f468c",
           "stakeMON": 75000000
         }
       ]
@@ -2481,7 +2496,7 @@
     {
       "id": 120,
       "name": "Validatrium",
-      "totalStakeMON": 75101245.43366115,
+      "totalStakeMON": 75101254.64855413,
       "mfStakeMON": 75000000,
       "mfSharePct": 99.86,
       "mfWalletCount": 1,
@@ -2496,7 +2511,7 @@
     {
       "id": 205,
       "name": "Obelisk",
-      "totalStakeMON": 75100109.76719345,
+      "totalStakeMON": 75100111.90483534,
       "mfStakeMON": 75000000,
       "mfSharePct": 99.86,
       "mfWalletCount": 1,
@@ -2524,21 +2539,6 @@
       ]
     },
     {
-      "id": 85,
-      "name": "StakeAngle",
-      "totalStakeMON": 75100003,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 99.86,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x0638576e9aca1618302fb6215c5d88ac1d0753d7",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
       "id": 49,
       "name": "FTP",
       "totalStakeMON": 75100004,
@@ -2549,6 +2549,21 @@
       "contributions": [
         {
           "wallet": "0x131f333782a83873d518ec0975abbc1bf07c7fa3",
+          "stakeMON": 75000000
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "name": "StakeAngle",
+      "totalStakeMON": 75100003,
+      "mfStakeMON": 75000000,
+      "mfSharePct": 99.86,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x0638576e9aca1618302fb6215c5d88ac1d0753d7",
           "stakeMON": 75000000
         }
       ]
@@ -2629,21 +2644,6 @@
       ]
     },
     {
-      "id": 228,
-      "name": "OriginStake",
-      "totalStakeMON": 75100000,
-      "mfStakeMON": 75000000,
-      "mfSharePct": 99.86,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0x02004d41bdb94497d34cd603767e71d3127a6285",
-          "stakeMON": 75000000
-        }
-      ]
-    },
-    {
       "id": 226,
       "name": "Punq Ops",
       "totalStakeMON": 75100000,
@@ -2661,9 +2661,9 @@
     {
       "id": 165,
       "name": "Kraken",
-      "totalStakeMON": 649845232.5011637,
+      "totalStakeMON": 818274690.2645403,
       "mfStakeMON": 35000000,
-      "mfSharePct": 5.38,
+      "mfSharePct": 4.27,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": false,
       "contributions": [
@@ -2676,9 +2676,9 @@
     {
       "id": 169,
       "name": "Gemini",
-      "totalStakeMON": 124170134.96482816,
+      "totalStakeMON": 128108208.98771413,
       "mfStakeMON": 35000000,
-      "mfSharePct": 28.18,
+      "mfSharePct": 27.32,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": false,
       "contributions": [
@@ -2691,9 +2691,9 @@
     {
       "id": 124,
       "name": "Ledger by P2P.org",
-      "totalStakeMON": 64629647.847856164,
+      "totalStakeMON": 70371637.40650804,
       "mfStakeMON": 35000000,
-      "mfSharePct": 54.15,
+      "mfSharePct": 49.73,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": false,
       "contributions": [
@@ -2706,9 +2706,9 @@
     {
       "id": 230,
       "name": "Infura",
-      "totalStakeMON": 54246124.833609626,
+      "totalStakeMON": 54212082.799939126,
       "mfStakeMON": 35000000,
-      "mfSharePct": 64.52,
+      "mfSharePct": 64.56,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": false,
       "contributions": [
@@ -2721,9 +2721,9 @@
     {
       "id": 77,
       "name": "Omakase",
-      "totalStakeMON": 37948283.88826556,
+      "totalStakeMON": 37372983.3304705,
       "mfStakeMON": 35000000,
-      "mfSharePct": 92.23,
+      "mfSharePct": 93.65,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -2736,44 +2736,14 @@
     {
       "id": 95,
       "name": "Chainlayer",
-      "totalStakeMON": 39384302.629035905,
+      "totalStakeMON": 39377026.16567411,
       "mfStakeMON": 35000000,
-      "mfSharePct": 88.86,
+      "mfSharePct": 88.88,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
         {
           "wallet": "0x84e4a2066ef7d90f57f7c437d7e0aaeca6e21a63",
-          "stakeMON": 35000000
-        }
-      ]
-    },
-    {
-      "id": 57,
-      "name": "Meria",
-      "totalStakeMON": 35535192.21665257,
-      "mfStakeMON": 35000000,
-      "mfSharePct": 98.49,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0xa9b43b5cd76076d85ac548e73dafb9ebb2532f1c",
-          "stakeMON": 35000000
-        }
-      ]
-    },
-    {
-      "id": 24,
-      "name": "BlockPI",
-      "totalStakeMON": 35441908.53283101,
-      "mfStakeMON": 35000000,
-      "mfSharePct": 98.75,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0xa94bb28ba1d41598145110635450a3bda93e6f2c",
           "stakeMON": 35000000
         }
       ]
@@ -2794,16 +2764,31 @@
       ]
     },
     {
-      "id": 171,
-      "name": "BitGo",
-      "totalStakeMON": 35300021.88782101,
+      "id": 57,
+      "name": "Meria",
+      "totalStakeMON": 35587106.29700355,
       "mfStakeMON": 35000000,
-      "mfSharePct": 99.15,
+      "mfSharePct": 98.35,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
         {
-          "wallet": "0x131f333782a83873d518ec0975abbc1bf07c7fa3",
+          "wallet": "0xa9b43b5cd76076d85ac548e73dafb9ebb2532f1c",
+          "stakeMON": 35000000
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "name": "BlockPI",
+      "totalStakeMON": 35462507.57820825,
+      "mfStakeMON": 35000000,
+      "mfSharePct": 98.69,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0xa94bb28ba1d41598145110635450a3bda93e6f2c",
           "stakeMON": 35000000
         }
       ]
@@ -2811,9 +2796,9 @@
     {
       "id": 80,
       "name": "✅ CryptoCrew",
-      "totalStakeMON": 35407858.45979148,
+      "totalStakeMON": 35416108.52857568,
       "mfStakeMON": 35000000,
-      "mfSharePct": 98.84,
+      "mfSharePct": 98.82,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -2824,11 +2809,26 @@
       ]
     },
     {
+      "id": 171,
+      "name": "BitGo",
+      "totalStakeMON": 35300221.88782101,
+      "mfStakeMON": 35000000,
+      "mfSharePct": 99.14,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0x131f333782a83873d518ec0975abbc1bf07c7fa3",
+          "stakeMON": 35000000
+        }
+      ]
+    },
+    {
       "id": 122,
       "name": "BlockHunters 🎯",
-      "totalStakeMON": 35362799.1825621,
+      "totalStakeMON": 35335621.34982253,
       "mfStakeMON": 35000000,
-      "mfSharePct": 98.97,
+      "mfSharePct": 99.05,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
@@ -2839,9 +2839,24 @@
       ]
     },
     {
+      "id": 32,
+      "name": "Kukis Global",
+      "totalStakeMON": 35253877.69145681,
+      "mfStakeMON": 35000000,
+      "mfSharePct": 99.27,
+      "mfWalletCount": 1,
+      "fallsBelowFloorIfMFLeaves": true,
+      "contributions": [
+        {
+          "wallet": "0xc0acbbc1a159e31a50062e2801f19b98f605fb75",
+          "stakeMON": 35000000
+        }
+      ]
+    },
+    {
       "id": 161,
       "name": "Animoca Brands",
-      "totalStakeMON": 35190565.36055679,
+      "totalStakeMON": 35190635.47925679,
       "mfStakeMON": 35000000,
       "mfSharePct": 99.45,
       "mfWalletCount": 1,
@@ -2849,21 +2864,6 @@
       "contributions": [
         {
           "wallet": "0x5e5cd561c772968d739824ad834aecce78e878b4",
-          "stakeMON": 35000000
-        }
-      ]
-    },
-    {
-      "id": 32,
-      "name": "Kukis Global",
-      "totalStakeMON": 35272243.720152386,
-      "mfStakeMON": 35000000,
-      "mfSharePct": 99.22,
-      "mfWalletCount": 1,
-      "fallsBelowFloorIfMFLeaves": true,
-      "contributions": [
-        {
-          "wallet": "0xc0acbbc1a159e31a50062e2801f19b98f605fb75",
           "stakeMON": 35000000
         }
       ]
@@ -2884,16 +2884,16 @@
       ]
     },
     {
-      "id": 188,
-      "name": "AltLayer",
-      "totalStakeMON": 35122335.10466578,
+      "id": 132,
+      "name": "Ankr",
+      "totalStakeMON": 35131165.7,
       "mfStakeMON": 35000000,
-      "mfSharePct": 99.65,
+      "mfSharePct": 99.62,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
         {
-          "wallet": "0xe02556baa379a8fad78260e35236fc72a2e897af",
+          "wallet": "0x294123afe9195652610e2320aeaae692a13f468c",
           "stakeMON": 35000000
         }
       ]
@@ -2914,16 +2914,16 @@
       ]
     },
     {
-      "id": 132,
-      "name": "Ankr",
-      "totalStakeMON": 35131165.7,
+      "id": 188,
+      "name": "AltLayer",
+      "totalStakeMON": 35122335.10466578,
       "mfStakeMON": 35000000,
-      "mfSharePct": 99.62,
+      "mfSharePct": 99.65,
       "mfWalletCount": 1,
       "fallsBelowFloorIfMFLeaves": true,
       "contributions": [
         {
-          "wallet": "0x294123afe9195652610e2320aeaae692a13f468c",
+          "wallet": "0xe02556baa379a8fad78260e35236fc72a2e897af",
           "stakeMON": 35000000
         }
       ]

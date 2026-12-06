@@ -430,5 +430,21 @@
     "foundation_validators_receiving": 193,
     "majority_dependent": 183,
     "floor_vulnerable": 158
+  },
+  {
+    "date": "2026-12-06",
+    "epoch": 2568,
+    "nakamoto_liveness": 19,
+    "nakamoto_safety": 88,
+    "gini": 0.35,
+    "hhi": 161,
+    "top10_share_pct": 26.55,
+    "active_validators": 198,
+    "commission_at_vdp_cap": 170,
+    "foundation_share_pct": 69.17,
+    "foundation_total_mon": 16165000000,
+    "foundation_validators_receiving": 194,
+    "majority_dependent": 181,
+    "floor_vulnerable": 158
   }
 ]
